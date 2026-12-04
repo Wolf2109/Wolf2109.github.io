@@ -23,6 +23,7 @@
     <link href="css/style.css" rel="stylesheet" />
     <link href="css/chatbot.css" rel="stylesheet" />
     <link href="css/motorsport.css" rel="stylesheet" />
+    <link href="css/performance.css" rel="stylesheet" />
   </head>
   <body class="page-konfigurator">
     <svg aria-hidden="true" class="icon-sprite" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -168,15 +169,12 @@
       </section>
       <section class="section">
         <div class="wrap">
-          <div class="embed">
-            <iframe allowfullscreen="" loading="lazy" src="https://portal.stgfiles.com/embed/chip-tuning?primary_color=%23d41620&amp;secondary_color=%23ed343b&amp;bg_color=%23111214&amp;text_color=%23ffffff&amp;dynochart=0" title="Konfigurator vozila"></iframe>
+          <div id="gain-catalog" class="gain-catalog" translate="no">
+            <div class="gain-filters" id="gain-filters"></div>
+            <div id="gain-results" aria-live="polite"></div>
+            <noscript>Za prikaz kataloga omogućite JavaScript.</noscript>
           </div>
           <p class="price-note">Za potvrdu kompatibilnosti kontaktirajte nas.</p>
-          <div class="embed-fallback">
-            <p>Ukoliko se konfigurator ne učita, otvorite ga direktno.</p>
-            <a class="btn btn--ghost" href="https://portal.stgfiles.com/embed/chip-tuning?primary_color=%23d41620&amp;secondary_color=%23ed343b&amp;bg_color=%23111214&amp;text_color=%23ffffff&amp;dynochart=0" rel="noopener" target="_blank">Otvori konfigurator <span aria-hidden="true" class="arrow">↗</span>
-            </a>
-          </div>
         </div>
       </section>
     </main>
@@ -249,5 +247,6 @@
     <script defer="" src="js/language-switch.js"></script>
     <script defer="" src="js/chatbot.js"></script>
     <script defer="" src="js/motorsport.js"></script>
+    <script defer src="js/performance.js"></script>
   </body>
 </html>
