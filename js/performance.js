@@ -37,8 +37,11 @@
     box.classList.add('is-open');
     trigger.setAttribute('aria-expanded','true');
     openSelect = box;
-    const selected = panel.querySelector('.is-selected');
-    if(selected) panel.scrollTop = Math.max(0, selected.offsetTop - panel.clientHeight / 2);
+    const search = panel.querySelector('input');
+    search.value = '';
+    search.dispatchEvent(new Event('input'));
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches && !window.matchMedia('(any-pointer: coarse)').matches) search.focus({preventScroll:true});
+    else trigger.focus({preventScroll:true});
   }
   function enhanceSelects(){
     const labels = filters.querySelectorAll('.gain-filter-select');
@@ -56,8 +59,8 @@
       const trigger = document.createElement('button');
       trigger.type = 'button';
       trigger.className = 'gain-select__trigger';
-      trigger.setAttribute('aria-haspopup','listbox');
-      trigger.setAttribute('aria-label', label.firstChild.textContent.trim() + ': ' + (select.options[select.selectedIndex]?.textContent || '')); 
+      trigger.setAttribute('aria-haspopup','true');
+      trigger.setAttribute('aria-label', label.firstChild.textContent.trim() + (select.value ? ': ' + (select.options[select.selectedIndex]?.textContent || '') : '')); 
       trigger.setAttribute('aria-expanded','false');
       trigger.textContent = select.options[select.selectedIndex]?.textContent || select.options[0]?.textContent || '';
       if(!select.value) trigger.classList.add('is-placeholder');
@@ -65,11 +68,39 @@
       const panel = document.createElement('div');
       panel.className = 'gain-select__panel';
       panel.hidden = true;
-      panel.setAttribute('role','listbox');
+      panel.setAttribute('role','group');
       panel.id = 'gain-list-' + select.dataset.field;
       trigger.setAttribute('aria-controls', panel.id);
       panel.setAttribute('aria-label', label.firstChild?.textContent?.trim() || 'Options');
+      const search = document.createElement('input');
+      search.type = 'search';
+      search.className = 'gain-select__search';
+      search.placeholder = t('Pretraži…','Search…');
+      search.setAttribute('aria-label', t('Pretraži opcije','Search options') + ': ' + label.firstChild.textContent.trim());
+      search.autocomplete = 'off';
+      const list = document.createElement('div');
+      list.className = 'gain-select__list';
+      list.setAttribute('role','listbox');
+      list.setAttribute('aria-label',label.firstChild.textContent.trim());
+      const empty = document.createElement('div');
+      empty.className = 'gain-select__empty';
+      empty.textContent = t('Nema rezultata.','No results.');
+      empty.setAttribute('role','status');
+      empty.hidden = true;
+      panel.append(search,list,empty);
+      const normalize = v => v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'dj');
+      search.addEventListener('input', () => {
+        const q = normalize(search.value.trim());
+        let count = 0;
+        list.querySelectorAll('.gain-select__option').forEach(btn => {
+          btn.hidden = !!q && (!btn.dataset.value || !q.split(/\s+/).every(word => normalize(btn.textContent).includes(word)));
+          if(!btn.hidden && btn.dataset.value) count++;
+        });
+        empty.hidden = count !== 0;
+        list.scrollTop = 0;
+      });
       [...select.options].forEach((opt, idx) => {
+        if (!opt.value) return;
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'gain-select__option' + (idx===0 ? ' is-placeholder' : '') + (opt.selected ? ' is-selected' : '');
@@ -84,21 +115,23 @@
           select.dispatchEvent(new Event('change', {bubbles:true}));
           closeSelect(custom);
         });
-        panel.appendChild(btn);
+        list.appendChild(btn);
       });
       trigger.addEventListener('click', () => {
         if(custom.classList.contains('is-open')) closeSelect(custom, true);
         else openCustomSelect(custom);
       });
       trigger.addEventListener('keydown', (e) => {
-        if(e.key==='ArrowDown' || e.key==='Enter' || e.key===' '){ e.preventDefault(); openCustomSelect(custom); panel.querySelector('.gain-select__option.is-selected, .gain-select__option')?.focus(); }
+        if(e.key==='ArrowDown' || e.key==='Enter' || e.key===' '){ e.preventDefault(); openCustomSelect(custom); }
       });
       panel.addEventListener('keydown', (e) => {
-        const items = [...panel.querySelectorAll('.gain-select__option')];
+        const items = [...list.querySelectorAll('.gain-select__option:not([hidden])')];
         const index = items.indexOf(document.activeElement);
         if(e.key==='Escape'){ e.preventDefault(); closeSelect(custom, true); }
+        if(e.target===search && e.key==='Enter'){ e.preventDefault(); items.find(btn=>btn.dataset.value)?.click(); return; }
+        if(e.target===search && !['ArrowDown','ArrowUp','Escape'].includes(e.key)) return;
         if(e.key==='ArrowDown'){ e.preventDefault(); items[(index+1+items.length)%items.length]?.focus(); }
-        if(e.key==='ArrowUp'){ e.preventDefault(); items[(index-1+items.length)%items.length]?.focus(); }
+        if(e.key==='ArrowUp'){ e.preventDefault(); if(index<=0) search.focus(); else items[index-1]?.focus(); }
         if(e.key==='Home'){ e.preventDefault(); items[0]?.focus(); }
         if(e.key==='End'){ e.preventDefault(); items[items.length-1]?.focus(); }
       });
@@ -108,7 +141,7 @@
   }
   function renderFilters(){
     if(openSelect) closeSelect(openSelect);
-    filters.innerHTML=fields.map((k,i)=>`<div class="gain-filter-select"><span>${esc([t('Marka','Make'),t('Model','Model'),t('Generacija','Generation')][i])}</span><select data-field="${k}" ${!loaded||(i&&!state[fields[i-1]])?'disabled':''}><option value="">${t('Izaberite','Select')}</option>${options(i).map(v=>`<option value="${esc(v)}" ${state[k]===v?'selected':''}>${esc(v)}</option>`).join('')}</select></div>`).join('');
+    filters.innerHTML=fields.map((k,i)=>`<div class="gain-filter-select"><span>${esc([t('Marka','Make'),t('Model','Model'),t('Generacija','Generation')][i])}</span><select data-field="${k}" ${!loaded||(i&&!state[fields[i-1]])?'disabled':''}><option value="">${esc([t('Marka','Make'),t('Model','Model'),t('Generacija','Generation')][i])}</option>${options(i).map(v=>`<option value="${esc(v)}" ${state[k]===v?'selected':''}>${esc(v)}</option>`).join('')}</select></div>`).join('');
     enhanceSelects();
   }
   function value(r,k){return k==='hp_gain'?delta(r.stock_hp,r.stage1_hp):k==='nm_gain'?delta(r.stock_nm,r.stage1_nm):k==='ecu'?ecu(r):r[k];}
@@ -130,6 +163,12 @@
   results.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.engine){state.detail=b.dataset.engine;render();results.querySelector('[data-back]')?.focus({preventScroll:true});results.scrollIntoView({block:'start'});}else if(b.hasAttribute('data-back')){const id=state.detail;state.detail=null;render();[...results.querySelectorAll('[data-engine]')].find(el=>el.dataset.engine===id&&el.getClientRects().length)?.focus();}else if(b.dataset.sort){state.dir=state.sort===b.dataset.sort?-state.dir:1;state.sort=b.dataset.sort;render();results.querySelector(`[data-sort="${state.sort}"]`)?.focus();}else if(b.hasAttribute('data-direction')){state.dir=-state.dir;render();results.querySelector('[data-direction]')?.focus();}});
   document.addEventListener('click', e => { if(openSelect && !e.target.closest('.gain-select')) closeSelect(openSelect); });
   document.addEventListener('keydown', e => { if(e.key==='Escape' && openSelect) closeSelect(openSelect, true); });
-  new MutationObserver(()=>{renderFilters();render();}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  let renderedLanguage = document.documentElement.lang;
+  new MutationObserver(()=>{
+    const language = document.documentElement.lang;
+    if(language === renderedLanguage) return;
+    renderedLanguage = language;
+    renderFilters();render();
+  }).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   renderFilters();render();fetch('data/vehicles_gain.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(v=>{if(!Array.isArray(v))throw Error('Invalid catalogue');data=v;loaded=true;renderFilters();render();}).catch(()=>{failed=true;render();});
 })();

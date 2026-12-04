@@ -46,3 +46,11 @@
 .gain-select.is-open{z-index:50}
 .gain-select__option:hover,.gain-select__option:focus-visible{background:#352529;box-shadow:inset 3px 0 0 var(--lamp)}
 @media(max-width:760px),(pointer:coarse){.gain-select__panel{max-height:min(300px,42vh)}.gain-select__option{min-height:48px;font-size:16px}.gain-select__trigger{font-size:16px}}
+
+/* Searchable vehicle dropdowns */
+.gain-select__panel{overflow:hidden;max-height:none}
+.gain-select__search{box-sizing:border-box;width:100%;min-width:0;min-height:44px;padding:10px 12px;margin-bottom:6px;border:1px solid #45474c;background:#111214;color:var(--ink);font:400 1rem/1.3 var(--f-body);letter-spacing:normal;text-transform:none;border-radius:4px;color-scheme:dark}
+.gain-select__search:focus{outline:1px solid var(--lamp-hi);border-color:var(--lamp-hi)}
+.gain-select__list{max-height:min(260px,36vh);overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#555 transparent}
+.gain-select__option[hidden],.gain-select__empty[hidden]{display:none!important}
+.gain-select__empty{padding:12px;color:var(--ink-2);font:400 .95rem var(--f-body);letter-spacing:normal;text-transform:none}

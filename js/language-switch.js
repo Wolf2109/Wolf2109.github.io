@@ -10,7 +10,7 @@
             "Početna": "Home",
             "Usluge": "Services",
             "Cenovnik": "Pricing",
-            "Konfigurator": "Vehicle Configurator",
+            "Tuning": "Tuning",
             "Galerija": "Gallery",
             "O nama": "About Us",
             "Kontakt": "Contact",
@@ -124,8 +124,7 @@
             "Podrška Nakon Usluge": "After-Service Support",
             "Fleksibilnost": "Flexibility",
             "Želite Da Saznate Više?": "Want to Learn More?",
-            "Konfigurator vozila": "Vehicle Configurator",
-            "Proverite dostupne opcije za vaše vozilo": "Check the available options for your vehicle",
+            "Proverite potencijalno povećanje snage i obrtnog momenta vašeg vozila.": "Discover your vehicle’s potential power and torque gains.",
             "Stojimo vam na raspolaganju za sva pitanja i zakazivanje termina": "We are available for questions and appointment bookings",
             "Pošaljite Poruku": "Send a Message",
             "Ime i Prezime *": "Full Name *",
@@ -349,6 +348,7 @@
             "Radimo sa svim markama:": "We work with all makes:",
             "VAG grupa, BMW, Mercedes, Renault, Peugeot, Citroën, Fiat, Opel i sve ostale.": "VAG group, BMW, Mercedes, Renault, Peugeot, Citroën, Fiat, Opel and all others.",
             "Za potvrdu kompatibilnosti kontaktirajte nas.": "Contact us to confirm compatibility.",
+            "Prikazane vrednosti su procene i mogu se razlikovati u zavisnosti od stanja vozila.": "Displayed values are estimates and may vary depending on vehicle condition.",
             "Senzori": "Sensors",
             "Mobilna dijagnostika": "Mobile diagnostics",
             "Kodiranje ECU modula": "ECU module coding",
@@ -474,6 +474,7 @@
                 else if (lang === 'sr') node.nodeValue = node.__adlOriginal;
             }
             document.querySelectorAll('[placeholder],[aria-label]').forEach(el => {
+                if (el.closest('[translate="no"], .notranslate')) return;
                 ['placeholder', 'aria-label'].forEach(attr => {
                     const val = el.getAttribute(attr);
                     if (!val) return;
@@ -493,7 +494,7 @@
                 if (!d.dataset.sr) d.dataset.sr = d.content;
                 d.content = lang === 'en' ? d.dataset.en : d.dataset.sr;
             }
-            document.documentElement.lang = lang;
+            if (document.documentElement.lang !== lang) document.documentElement.lang = lang;
             document.querySelectorAll('.language-switch').forEach(el => {
                 el.querySelector('input').checked = lang === 'en';
                 el.setAttribute('aria-label', lang === 'en' ? 'Choose language' : 'Izaberite jezik');
@@ -514,8 +515,12 @@
             });
         }
         let busy = false;
-        new MutationObserver(() => {
+        new MutationObserver(records => {
             if (busy || lang !== 'en') return;
+            if (records.every(record => {
+                const el = record.target.nodeType === 1 ? record.target : record.target.parentElement;
+                return el?.closest('[translate="no"], .notranslate');
+            })) return;
             busy = true;
             translate();
             busy = false;
