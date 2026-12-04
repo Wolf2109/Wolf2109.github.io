@@ -1,0 +1,33 @@
+/* Shared motorsport motion — no layout shifts or perpetual effects. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes wolf-rise { from {opacity:0;transform:translateY(12px)} to {opacity:1;transform:translateY(0)} }
+  @keyframes wolf-panel { from {opacity:0;transform:translateY(-6px) scale(.985)} to {opacity:1;transform:translateY(0) scale(1)} }
+  @keyframes wolf-bar { from {transform:scaleX(0)} to {transform:scaleX(1)} }
+  @keyframes wolf-menu { from {opacity:0;translate:0 -8px} to {opacity:1;translate:0 0} }
+  .hero-copy {animation-duration:.8s}
+  .hero-copy .hero-cta {animation:wolf-rise .55s .18s both}
+  .page-head h1 {animation:wolf-rise .55s .08s both}
+  .btn {transition:background .2s,color .2s,border-color .2s,box-shadow .25s,translate .25s,scale .15s}
+  .btn:active {scale:.97}
+  .card,.gain-card,.chip,.brand,.foot-links a,.gain-engine,.gain-select__search {transition:background-color .22s,border-color .22s,box-shadow .22s,color .22s,translate .22s}
+  .shot img,.tile-image img {transition:transform .55s cubic-bezier(.2,.75,.2,1),filter .35s}
+  .gain-filter-select.wolf-new {animation:wolf-rise .32s cubic-bezier(.2,.75,.2,1) both}
+  .gain-select.is-open .gain-select__panel {animation:wolf-panel .22s cubic-bezier(.2,.75,.2,1) both;transform-origin:top center}
+  .gain-select__trigger {transition:border-color .22s,box-shadow .22s,background-color .22s}
+  .gain-select.is-open .gain-select__trigger {box-shadow:0 0 0 3px #ff51571c,0 8px 24px #0005}
+  .gain-select__option {transition:background-color .16s,color .16s,padding-left .18s}
+  #gain-results > .gain-detail,#gain-results > .gain-table-wrap,#gain-results > .gain-mobile,#gain-results > h2 {animation:wolf-rise .35s both}
+  .gain-bar {transform-origin:left center;animation:wolf-bar .75s cubic-bezier(.2,.75,.2,1) both}
+  .gain-bar.is-stage {animation-delay:.12s}
+  .faq details[open] > p {animation:wolf-rise .25s both}
+  .site-header.open .nav-links {animation:wolf-menu .25s ease-out both}
+  @media (hover:hover) and (pointer:fine) {
+    .btn:hover {translate:0 -2px;box-shadow:0 7px 18px #0004}
+    .card:hover,.gain-card:hover {border-color:var(--lamp);box-shadow:0 8px 24px #0003}
+    .shot button:hover img {transform:scale(1.055)}
+    .tile-image:hover img {transform:scale(1.045)}
+    .gain-engine:hover {translate:2px 0}
+    .gain-select__option:hover,.gain-select__option:focus-visible {padding-left:17px}
+    .chip:hover,.foot-links a:hover {translate:2px 0}
+  }
+}

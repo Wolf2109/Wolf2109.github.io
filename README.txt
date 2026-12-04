@@ -3,7 +3,7 @@ AUTO DIJAGNOSTIKA LAZAREVIĆ – MOTORSPORT REDIZAJN (novembar 2026)
 Sajt je običan HTML/CSS/JS, bez build koraka. Otpremite ceo folder na hosting kao i ranije.
 
 STRUKTURA
-  index.html, usluge.html, cenovnik.html, konfigurator.html, galerija.html, o-nama.html, kontakt.html
+  index.html, usluge.html, cenovnik.html, tuning.html, galerija.html, o-nama.html, kontakt.html
   css/style.css          osnovni raspored i komponente
   css/motorsport.css     novi vizuelni sistem i responsive pravila
   css/chatbot.css        stilovi chatbota

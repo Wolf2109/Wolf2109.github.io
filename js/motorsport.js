@@ -43,7 +43,7 @@
     });
     if ('IntersectionObserver' in window && !reduced) {
         document.documentElement.classList.add('motion-ready');
-        const items = document.querySelectorAll('.feature-tile,.step,.svc-article,.why .dl>div,.contact-split .card,.about-photo,.reach img,.page-head + .section .card,.price-table,.embed,.faq details');
+        const items = document.querySelectorAll('.feature-tile,.step,.svc-article,.why .dl>div,.contact-split .card,.about-photo,.reach img,.page-head + .section .card,.price-table,.embed,.faq details,.section-head,.foot-grid > div,.shot:not([hidden]),.cta-band > div');
         const observer = new IntersectionObserver(entries => entries.forEach(e => {
             if (e.isIntersecting) {
                 e.target.classList.add('in-view');

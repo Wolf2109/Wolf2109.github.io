@@ -54,3 +54,5 @@
 .gain-select__list{max-height:min(260px,36vh);overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#555 transparent}
 .gain-select__option[hidden],.gain-select__empty[hidden]{display:none!important}
 .gain-select__empty{padding:12px;color:var(--ink-2);font:400 .95rem var(--f-body);letter-spacing:normal;text-transform:none}
+
+
