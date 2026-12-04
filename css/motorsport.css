@@ -45,3 +45,533 @@ html,body{background:#111214!important}body{font-size:15px;line-height:1.65;over
 .foot-bottom em a:hover,.foot-bottom em a:focus-visible{color:#ff3d47;text-decoration:none;letter-spacing:.03em;text-shadow:0 0 14px rgba(227,33,43,.75),0 0 4px rgba(227,33,43,.5)}
 .foot-bottom em a:active{transform:translateY(-1px) scale(1.03)}
 @media(prefers-reduced-motion:reduce){.foot-bottom em a{transition:color .2s}.foot-bottom em a:hover,.foot-bottom em a:focus-visible{transform:none;letter-spacing:inherit}}
+
+/* ==========================================================================
+   ADL / MOTORSPORT — ISPRAVLJEN TUNING DROPDOWN + RADIONIČKI DETALJI
+   ========================================================================== */
+
+/* 1. Dublji kontrast površina i tehnička mreža */
+.hero {
+  background:
+    radial-gradient(circle at 88% 18%, rgba(227, 33, 43, .14), transparent 38%),
+    linear-gradient(180deg, #0d0e10 0%, #111214 100%);
+  border-bottom: 2px solid #e3212b;
+}
+
+.hero::before,
+.page-head::before,
+.final-cta::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .035) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.page-index .expertise {
+  background: #111214;
+  border-top: 1px solid #2a2c30;
+}
+
+.page-index .expertise + .section--white {
+  background: #17191c;
+  border-block: 1px solid #2d3035;
+}
+
+/* 2. Chamfer samo na .cluster (na .gain-catalog NE stavljamo clip-path da se dropdown ne bi odsecao) */
+.cluster {
+  background: linear-gradient(155deg, #23262a 0%, #141619 72%);
+  border: 1px solid #41444a;
+  border-top: 3px solid #e3212b;
+  box-shadow: 0 26px 55px rgba(0, 0, 0, .65), inset 0 1px 0 rgba(255, 255, 255, .06);
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+}
+
+.gain-catalog {
+  position: relative;
+  background: linear-gradient(155deg, #23262a 0%, #141619 72%);
+  border: 1px solid #41444a;
+  border-top: 3px solid #e3212b;
+  box-shadow: 0 26px 55px rgba(0, 0, 0, .65), inset 0 1px 0 rgba(255, 255, 255, .06);
+  overflow: visible;
+}
+
+/* Osiguran prikaz i z-index dropdown menija na Tuning stranici */
+.gain-filters,
+.gain-filter-select,
+.gain-select {
+  overflow: visible;
+}
+
+.gain-select.is-open {
+  z-index: 80;
+}
+
+.gain-select__panel {
+  z-index: 90;
+}
+
+.cluster-code {
+  background: #111214;
+  border: 1px solid #35383e;
+  padding: 4px 8px;
+  color: #ff5057;
+}
+
+/* 3. Telemetrijski cenovnik u hero panelu */
+.pricecard .pricelist li {
+  border-bottom: 1px solid #2b2e33;
+}
+
+.pricecard .pricelist a {
+  position: relative;
+  padding: 13px 10px;
+  border-left: 3px solid transparent;
+  background: rgba(17, 18, 20, .45);
+  margin-bottom: 4px;
+  transition: background .18s var(--motion), border-color .18s var(--motion), padding-left .18s var(--motion);
+}
+
+.pricecard .pricelist a:hover,
+.pricecard .pricelist a:focus-visible {
+  background: linear-gradient(90deg, rgba(227, 33, 43, .18), rgba(37, 39, 43, .95) 55%);
+  border-left-color: #e3212b;
+  padding-left: 15px;
+}
+
+.pricecard .pricelist a:hover span {
+  color: #fff;
+}
+
+.pricecard .pricelist b {
+  font-size: 1.15rem;
+  letter-spacing: .02em;
+  text-shadow: 0 0 12px rgba(227, 33, 43, .28);
+}
+
+/* 4. Spec-strip i podržane marke */
+.spec-strip {
+  background: linear-gradient(180deg, #1d1f23 0%, #15171a 100%);
+  border-bottom: 1px solid #383b41;
+}
+
+.spec-strip::before {
+  width: 140px;
+  height: 6px;
+  top: -6px;
+}
+
+.spec-grid > div {
+  transition: background .25s;
+}
+
+.spec-grid > div:hover {
+  background: rgba(227, 33, 43, .06);
+}
+
+.spec-grid strong {
+  color: #fff;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, .6);
+}
+
+.spec-grid > div:last-child strong {
+  color: #ff5057;
+}
+
+.makes-list span {
+  background: linear-gradient(160deg, #212327, #15171a);
+  border: 1px solid #3a3d44;
+  border-bottom: 2px solid #2b2d32;
+  letter-spacing: .09em;
+  transition: transform .2s var(--motion), border-color .2s, color .2s, background .2s;
+}
+
+.makes-list span:hover {
+  transform: translateY(-2px);
+  border-color: #e3212b;
+  border-bottom-color: #e3212b;
+  background: linear-gradient(160deg, #2a181b, #191b1e);
+  color: #fff;
+}
+
+/* 5. Kartice usluga, radova i koraci */
+.feature-tile,
+.work,
+.svc-article,
+.card {
+  background: linear-gradient(165deg, #1e2024 0%, #131518 100%);
+  border: 1px solid #3c3f46;
+  border-top: 3px solid #e3212b;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .4);
+}
+
+.feature-tile:hover,
+.work:hover {
+  border-color: #ff5057;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .65), 0 0 0 1px rgba(227, 33, 43, .35);
+}
+
+.tile-index {
+  clip-path: polygon(0 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+  padding-right: 16px;
+  letter-spacing: .05em;
+}
+
+.work {
+  position: relative;
+  transition: transform .28s var(--motion), border-color .28s, box-shadow .28s;
+}
+
+.work:hover {
+  transform: translateY(-5px);
+}
+
+.work b {
+  color: #fff;
+  font-family: var(--f-display);
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: .015em;
+}
+
+.work span {
+  color: #ff5057;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  font-size: .76rem;
+}
+
+.step-n {
+  background: linear-gradient(150deg, #25282d, #15171a);
+  border: 1px solid #494c54;
+  box-shadow: 6px 6px 0 #0d0e10;
+}
+
+.page-index .steps .step {
+  border-top: 2px solid #454850;
+}
+
+.btn--ghost,
+.btn--line {
+  background: linear-gradient(180deg, #25282d, #1b1d21);
+  border: 1px solid #4c4f57;
+}
+
+.btn--ghost:hover,
+.btn--line:hover {
+  background: #2b1a1d;
+  border-color: #e3212b;
+  box-shadow: 0 8px 22px rgba(227, 33, 43, .22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pricecard .pricelist a,
+  .makes-list span,
+  .work {
+    transition: none;
+  }
+
+  .pricecard .pricelist a:hover,
+  .makes-list span:hover,
+  .work:hover {
+    transform: none;
+    padding-left: 10px;
+  }
+}
+
+/* ==========================================================================
+   ADL / MOTORSPORT — FAZA 2: TUNING REZULTATI, USLUGE, CENE, GALERIJA I FAQ
+   ========================================================================== */
+
+/* 1. Tuning rezultati i dyno trake (bez diranja dropdown vidljivosti) */
+.gain-card {
+  background: linear-gradient(160deg, #1f2226 0%, #131518 100%);
+  border: 1px solid #3d4047;
+  border-left: 4px solid #e3212b;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .35);
+}
+
+.gain-card:hover {
+  border-color: #ff5057;
+  border-left-color: #ff5057;
+}
+
+.gain-engine {
+  background: linear-gradient(180deg, #25282d, #1b1d21);
+  border: 1px solid #44474e;
+  border-left: 3px solid #e3212b;
+}
+
+.gain-engine:hover {
+  background: #2b1a1d;
+  border-color: #ff5057;
+}
+
+.gain-chart {
+  background: linear-gradient(165deg, #1e2024 0%, #131518 100%);
+  border: 1px solid #3b3e45;
+  border-top: 2px solid #e3212b;
+  padding: 16px;
+}
+
+.gain-track {
+  background: #2b2e34;
+  height: 12px;
+  border: 1px solid #3a3d44;
+}
+
+.gain-bar.is-stage {
+  background: linear-gradient(90deg, #b8141d 0%, #ff3b45 100%);
+  box-shadow: 0 0 14px rgba(227, 33, 43, .45);
+}
+
+/* 2. Bočni TOC, čekliste i tabela cena na unutrašnjim stranama */
+.toc {
+  background: linear-gradient(170deg, #1d1f23 0%, #141619 100%);
+  border: 1px solid #3b3e45;
+  border-top: 3px solid #e3212b;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .4);
+}
+
+.toc a.is-active,
+.toc a:hover {
+  background: linear-gradient(90deg, rgba(227, 33, 43, .2), #282a2e 65%);
+  border-left-color: #e3212b;
+  color: #fff;
+}
+
+.article-number {
+  text-shadow: 0 0 12px rgba(227, 33, 43, .3);
+}
+
+.price-table {
+  border: 1px solid #3f4249;
+  border-top: 3px solid #e3212b;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, .45);
+}
+
+.price-table tbody tr:hover {
+  background: linear-gradient(90deg, rgba(227, 33, 43, .08), #26292e 45%);
+}
+
+.price-table td.amount {
+  text-shadow: 0 0 12px rgba(227, 33, 43, .22);
+}
+
+/* 3. Galerija filter čipovi, lightbox i FAQ na kontakt strani */
+.chip {
+  background: linear-gradient(180deg, #212327, #16181b);
+  border: 1px solid #3e4148;
+  letter-spacing: .04em;
+}
+
+.chip[aria-pressed="true"] {
+  background: linear-gradient(180deg, #e8232d, #c4131c);
+  border-color: #ff5057;
+  box-shadow: 0 6px 18px rgba(227, 33, 43, .35);
+}
+
+.shot {
+  border-top: 2px solid #e3212b;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .38);
+}
+
+.shot:hover {
+  box-shadow: 0 16px 36px rgba(0, 0, 0, .62), 0 0 0 1px rgba(227, 33, 43, .3);
+}
+
+.faq details {
+  transition: border-color .2s, background-color .2s;
+}
+
+.faq details[open] {
+  background: linear-gradient(90deg, rgba(227, 33, 43, .07), #191b1e 35%);
+  border-color: #464951;
+  border-left: 3px solid #e3212b;
+}
+
+/* 4. Zaglavlje, footer i donja mobilna traka sa oštrijim radioničkim finišem */
+.site-header {
+  background: rgba(14, 15, 17, .96);
+  border-bottom: 1px solid #363940;
+}
+
+.site-header.scrolled {
+  border-bottom-color: rgba(227, 33, 43, .55);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .65);
+}
+
+.site-footer {
+  background: linear-gradient(180deg, #111214 0%, #0b0c0e 100%);
+  border-top: 2px solid #e3212b;
+}
+
+.callbar {
+  background: #0e0f11;
+  border-top: 2px solid #e3212b;
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, .65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gain-card,
+  .gain-engine,
+  .faq details {
+    transition: none;
+  }
+}
+
+/* ==========================================================================
+   ADL / MOTORSPORT — FAZA 3: KONTAKT FORMA, SPLASH, CHATBOT I MIKRO-DETALJI
+   ========================================================================== */
+
+/* 1. Kontakt forma — oštriji radionički inputi i crveni fokus */
+.contact-form .field label {
+  font: 700 .82rem/1.3 var(--f-body);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: #c7c9ce;
+}
+
+.contact-form .field input,
+.contact-form .field textarea {
+  background: #0e0f11;
+  border: 1px solid #3f4249;
+  border-left: 3px solid #494c54;
+  transition: border-color .2s, box-shadow .2s, background-color .2s;
+}
+
+.contact-form .field input:hover,
+.contact-form .field textarea:hover {
+  border-color: #5b5f68;
+}
+
+.contact-form .field input:focus,
+.contact-form .field textarea:focus {
+  background: #131518;
+  border-color: #ff5057;
+  border-left-color: #e3212b;
+  box-shadow: 0 0 0 3px rgba(227, 33, 43, .16);
+  outline: none;
+}
+
+.contact-form button[type="submit"] {
+  background: linear-gradient(135deg, #e3212b, #b8141d);
+  border-color: #e3212b;
+  color: #fff;
+  clip-path: polygon(9px 0, 100% 0, calc(100% - 9px) 100%, 0 100%);
+  font: 800 italic 1.15rem/1 var(--f-display);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+.contact-form button[type="submit"]:hover {
+  background: linear-gradient(135deg, #ff333e, #d71923);
+  box-shadow: 0 10px 26px rgba(227, 33, 43, .32);
+}
+
+/* 2. Kontakt redovi i kartica radnog vremena */
+.contact-rows a {
+  padding-inline: 8px;
+  border-left: 2px solid transparent;
+  transition: background-color .2s, border-color .2s, padding-left .2s;
+}
+
+.contact-rows a:hover {
+  background: rgba(227, 33, 43, .06);
+  border-left-color: #e3212b;
+  padding-left: 14px;
+}
+
+.hours tr.is-today {
+  background: rgba(227, 33, 43, .08);
+}
+
+.hours tr.is-today th {
+  padding-left: 10px;
+  color: #fff;
+}
+
+.hours tr.is-today td {
+  padding-right: 10px;
+  color: #ff5057;
+}
+
+/* 3. Splash ekran sa crvenim telemetrijskim odsjajem */
+#splash-screen {
+  background: #111214;
+}
+
+#splash-screen::after {
+  box-shadow: 0 0 14px rgba(227, 33, 43, .75);
+}
+
+/* 4. Plutajući chatbot prozor i launcher usklađeni sa radioničkim sistemom */
+.adl-chatbot .adl-chat-launcher {
+  background: linear-gradient(145deg, #e3212b, #b3121b);
+  border: 1px solid #ff5057;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .65), 0 0 18px rgba(227, 33, 43, .35);
+}
+
+.adl-chatbot .adl-chat-launcher:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, .75), 0 0 24px rgba(227, 33, 43, .55);
+}
+
+.adl-chatbot .adl-chat-window {
+  background: #15171a;
+  border: 1px solid #3f4249;
+  border-top: 3px solid #e3212b;
+  border-radius: 0;
+  box-shadow: 0 24px 54px rgba(0, 0, 0, .8);
+}
+
+.adl-chatbot .adl-chat-header {
+  background: linear-gradient(180deg, #222428, #191b1e);
+  border-bottom: 1px solid #34373e;
+}
+
+.adl-chatbot .adl-chat-quick button {
+  background: #202226;
+  border: 1px solid #3d4047;
+  transition: border-color .18s, background-color .18s;
+}
+
+.adl-chatbot .adl-chat-quick button:hover {
+  background: #2a181b;
+  border-color: #e3212b;
+}
+
+/* 5. Dugme za povratak na vrh */
+.top-button {
+  background: linear-gradient(180deg, #232529, #16181b);
+  border: 1px solid #44474e;
+  border-top: 2px solid #e3212b;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .5);
+}
+
+.top-button:hover {
+  background: #2b1a1d;
+  border-color: #ff5057;
+}
+
+/* 6. Suptilni skenirajući odsjaj preko slike u hero sekciji */
+.hero::after {
+  opacity: .62;
+  filter: contrast(1.06) saturate(.88);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-form .field input,
+  .contact-form .field textarea,
+  .contact-rows a,
+  .adl-chatbot .adl-chat-launcher,
+  .adl-chatbot .adl-chat-quick button {
+    transition: none;
+  }
+
+  .contact-rows a:hover,
+  .adl-chatbot .adl-chat-launcher:hover {
+    transform: none;
+    padding-left: 8px;
+  }
+}

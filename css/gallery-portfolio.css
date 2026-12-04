@@ -1,0 +1,14 @@
+.page-galerija [hidden]{display:none!important}
+.portfolio-thumbs button:focus-visible{outline:2px solid #ff6268;outline-offset:3px}
+.page-galerija .gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.page-galerija .shot{display:flex;flex-direction:column;min-width:0;border:1px solid #37393e;box-shadow:none;transition:border-color .25s,box-shadow .25s}.page-galerija .shot button{position:relative}.page-galerija .shot img{display:block;aspect-ratio:4/3;object-fit:cover}.page-galerija .shot figcaption{flex:1;padding:15px 16px 18px;border-top:2px solid #e3212b}.page-galerija .shot button::after{content:none}.page-galerija .shot button{cursor:pointer}.page-galerija .shot button:hover img,.page-galerija .shot button:focus-visible img{filter:brightness(1.08)}.page-galerija .lb-inner{grid-template-rows:minmax(0,1fr) auto auto;gap:8px;padding:58px 76px 14px}.page-galerija .lb-stage{overflow:auto;position:relative}.page-galerija .lb-stage img{cursor:default}.portfolio-thumbs{display:flex;gap:7px;overflow-x:auto;min-width:0;padding:4px;justify-content:safe center}.portfolio-thumbs button{flex:0 0 62px;height:49px;padding:0;border:2px solid transparent;background:#202225;cursor:pointer;overflow:hidden}.portfolio-thumbs button[aria-current=true]{border-color:#ff5057}.portfolio-thumbs img{width:100%;height:100%;object-fit:cover}.page-galerija .lb-cap{padding-top:0}.page-galerija .lb-cap b{font-size:1.4rem}.page-galerija .lb-cap span{font-size:.85rem}.page-galerija .lb-prev,.page-galerija .lb-next{top:43%;bottom:auto;transform:translateY(-50%)}
+@media(max-width:760px){.page-galerija .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.page-galerija .shot figcaption{padding:10px}.page-galerija .lb-inner{padding:58px 12px 12px}.page-galerija .lb-prev,.page-galerija .lb-next{width:38px;height:38px;background:#202225dd}.page-galerija .lb-prev{left:7px}.page-galerija .lb-next{right:7px}}
+@media(max-width:350px){.page-galerija .gallery{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.page-galerija .shot img{transition:none}}
+
+.page-galerija .shot:hover,.page-galerija .shot:focus-within{border-color:#e3212b;box-shadow:0 0 0 1px #e3212b,0 0 12px rgba(227,33,43,.55)}
+
+/* Hide the lightbox scrollbar while preserving thumbnail scrolling. */
+.page-galerija .lb-inner{min-width:0;grid-template-columns:minmax(0,1fr)}
+.page-galerija .lb-stage{min-width:0;overflow:hidden}
+.page-galerija .portfolio-thumbs{position:relative;max-width:100%;scrollbar-width:none;-ms-overflow-style:none}
+.page-galerija .portfolio-thumbs::-webkit-scrollbar{display:none;width:0;height:0}

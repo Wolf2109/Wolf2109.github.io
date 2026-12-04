@@ -8,11 +8,11 @@ STRUKTURA
   css/motorsport.css     novi vizuelni sistem i responsive pravila
   css/chatbot.css        stilovi chatbota
   js/motorsport.js       animacije, indikatori skrolovanja, aktivna navigacija i brojači
-  js/                    menu, lamps (lampice na početnoj), gallery, working-hours, working-items, kontaktForma, language-switch
+  js/                    menu, gallery, working-hours, working-items, kontaktForma, language-switch
   slike/                 originalne fotografije + slike/mini/ (male verzije za brzo učitavanje)
 
 KAKO DODATI NOVU SLIKU U GALERIJU
-  1. Ubacite sliku u slike/ (npr. slika47.jpg). Preporuka: napravite i malu verziju (širina ~560 px) u slike/mini/slika47.jpg.
+  1. Ubacite sliku u slike/ (npr. slika56.webp). Preporuka: napravite i malu verziju (širina ~560 px) u slike/mini/slika56.webp.
   2. U galerija.html na KRAJ liste (poslednji <figure>) kopirajte postojeći blok i izmenite ga:
      <figure class="shot" data-category="ecu"> ... </figure>
      data-category je "ecu" ili "dijagnostika". Najnovija slika se prikazuje prva.
@@ -37,7 +37,12 @@ INSTALACIJA / PROVERA
   5. Kontakt forma koristi postojeći EmailJS, konfigurator postojeći STGFiles embed; proverite ih na hostingu.
 
 NAPOMENA
-  Broj radova na pocetnoj strani predstavlja broj fotografija u galeriji u trenutku izrade (54).
-  Ako dodate radove, azurirajte prvu vrednost data-count i tekst u .spec-strip na index.html.
-  Nisu menjani originalni logo, fotografije, cene, telefonski brojevi ni nalog kontakt forme.
+  Broj objavljenih radova na početnoj automatski se računa iz galerija.html.
+  Ako učitavanje galerije ne uspe, prikazuje se rezervna vrednost 55.
+  Fotografije su optimizovane; cene, telefonski brojevi i nalog kontakt forme nisu menjani.
+  Pri ažuriranju postojećeg repozitorijuma uklonite i zastarele fajlove koji više nisu u ZIP-u.
   Lokalni linkovi i JS/CSS sintaksa su provereni; testiranje u stvarnom pregledaču i spoljnih servisa ostaje za hosting.
+
+  404.html ima ugrađen CSS i logo; postavite ga u koren izvora GitHub Pages.
+
+GALERIJA PORTFOLIO: Redosled (najnoviji prvo) i pregled sa minijaturama automatski se izvode iz figure.shot u galerija.html. Novi rad dodati na kraj HTML galerije kao i ranije. Originalne fotografije koriste JPG, a minijature isključivo WebP. PNG logotipi i ikone ostaju nepromenjeni. Ne grupisati vozila bez potvrde da se radi o istom vozilu.

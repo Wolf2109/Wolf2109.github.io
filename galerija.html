@@ -13,6 +13,13 @@
     <meta content="Pogledajte deo našeg rada i vozila koja smo servisirali: ECU tuning, DPF/EGR intervencije, dijagnostika i ažuriranje softvera." property="og:description" />
     <meta content="https://autodijagnostikalazarevic.rs/galerija.html" property="og:url" />
     <meta content="https://autodijagnostikalazarevic.rs/slike/og-image.png" property="og:image" />
+    <meta content="1200" property="og:image:width" />
+    <meta content="630" property="og:image:height" />
+    <meta content="Auto Dijagnostika Lazarević" property="og:image:alt" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Galerija radova | Auto Dijagnostika Lazarević" name="twitter:title" />
+    <meta content="Pogledajte deo našeg rada i vozila koja smo servisirali: ECU tuning, DPF/EGR intervencije, dijagnostika i ažuriranje softvera." name="twitter:description" />
+    <meta content="https://autodijagnostikalazarevic.rs/slike/og-image.png" name="twitter:image" />
     <meta content="#111214" name="theme-color" />
     <link href="slike/favicon-48.png" rel="icon" type="image/png" />
     <link href="slike/apple-touch-icon.png" rel="apple-touch-icon" />
@@ -24,9 +31,10 @@
     <link href="css/chatbot.css" rel="stylesheet" />
     <link href="css/motorsport.css" rel="stylesheet" />
     <link href="css/animations.css" rel="stylesheet" />
+    <link href="css/gallery-portfolio.css" rel="stylesheet" />
   </head>
   <body class="page-galerija">
-    <svg aria-hidden="true" class="icon-sprite" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <svg aria-hidden="true" class="icon-sprite" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg" focusable="false">
       <symbol id="i-phone" viewBox="0 0 24 24">
         <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
       </symbol>
@@ -169,18 +177,10 @@
       </section>
       <section class="section">
         <div class="wrap">
-          <div aria-label="Filter galerije" class="chips" role="group">
-            <button aria-pressed="true" class="chip" data-filter="all" type="button">Sve <span class="count"></span>
-            </button>
-            <button aria-pressed="false" class="chip" data-filter="ecu" type="button">ECU tuning i modifikacije <span class="count"></span>
-            </button>
-            <button aria-pressed="false" class="chip" data-filter="dijagnostika" type="button">Dijagnostika i ažuriranje softvera <span class="count"></span>
-            </button>
-          </div>
           <div class="gallery" id="gallery">
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: BMW 118d | EGR OFF" type="button">
-                <img alt="BMW 118d – EGR OFF" data-full="slike/slika1.jpg" height="746" loading="lazy" src="slike/mini/slika1.jpg" width="560" />
+                <img alt="BMW 118d – EGR OFF" data-full="slike/slika1.jpg" height="746" loading="lazy" src="slike/mini/slika1.webp" width="560" />
               </button>
               <figcaption>
                 <b>BMW 118d</b>
@@ -189,7 +189,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Opel Corsa D 1.3 CDTi EcoFlex | DPF OFF" type="button">
-                <img alt="Opel Corsa D 1.3 CDTi EcoFlex – DPF OFF" data-full="slike/slika2.jpg" height="746" loading="lazy" src="slike/mini/slika2.jpg" width="560" />
+                <img alt="Opel Corsa D 1.3 CDTi EcoFlex – DPF OFF" data-full="slike/slika2.jpg" height="746" loading="lazy" src="slike/mini/slika2.webp" width="560" />
               </button>
               <figcaption>
                 <b>Opel Corsa D 1.3 CDTi EcoFlex</b>
@@ -198,7 +198,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Passat B6 1.9 TDI | DPF OFF" type="button">
-                <img alt="VW Passat B6 1.9 TDI – DPF OFF" data-full="slike/slika3.jpg" height="746" loading="lazy" src="slike/mini/slika3.jpg" width="560" />
+                <img alt="VW Passat B6 1.9 TDI – DPF OFF" data-full="slike/slika3.jpg" height="746" loading="lazy" src="slike/mini/slika3.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Passat B6 1.9 TDI</b>
@@ -207,7 +207,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Golf VI 1.6 TDI | DPF OFF" type="button">
-                <img alt="VW Golf VI 1.6 TDI – DPF OFF" data-full="slike/slika4.jpg" height="746" loading="lazy" src="slike/mini/slika4.jpg" width="560" />
+                <img alt="VW Golf VI 1.6 TDI – DPF OFF" data-full="slike/slika4.jpg" height="746" loading="lazy" src="slike/mini/slika4.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Golf VI 1.6 TDI</b>
@@ -216,7 +216,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Kia Ceed 1.4 CRDi | DPF OFF" type="button">
-                <img alt="Kia Ceed 1.4 CRDi – DPF OFF" data-full="slike/slika5.jpg" height="746" loading="lazy" src="slike/mini/slika5.jpg" width="560" />
+                <img alt="Kia Ceed 1.4 CRDi – DPF OFF" data-full="slike/slika5.jpg" height="746" loading="lazy" src="slike/mini/slika5.webp" width="560" />
               </button>
               <figcaption>
                 <b>Kia Ceed 1.4 CRDi</b>
@@ -225,7 +225,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Ford Fiesta MK6 1.4 TDCi | EGR OFF" type="button">
-                <img alt="Ford Fiesta MK6 1.4 TDCi – EGR OFF" data-full="slike/slika6.jpg" height="746" loading="lazy" src="slike/mini/slika6.jpg" width="560" />
+                <img alt="Ford Fiesta MK6 1.4 TDCi – EGR OFF" data-full="slike/slika6.jpg" height="746" loading="lazy" src="slike/mini/slika6.webp" width="560" />
               </button>
               <figcaption>
                 <b>Ford Fiesta MK6 1.4 TDCi</b>
@@ -234,7 +234,7 @@
             </figure>
             <figure class="shot" data-category="dijagnostika">
               <button aria-label="Povećaj sliku: Škoda Octavia vRS | Ažuriranje softvera i mapa RNS 510" type="button">
-                <img alt="Škoda Octavia vRS – Ažuriranje softvera i mapa RNS 510" data-full="slike/slika7.jpg" height="746" loading="lazy" src="slike/mini/slika7.jpg" width="560" />
+                <img alt="Škoda Octavia vRS – Ažuriranje softvera i mapa RNS 510" data-full="slike/slika7.jpg" height="746" loading="lazy" src="slike/mini/slika7.webp" width="560" />
               </button>
               <figcaption>
                 <b>Škoda Octavia vRS</b>
@@ -243,7 +243,7 @@
             </figure>
             <figure class="shot" data-category="dijagnostika">
               <button aria-label="Povećaj sliku: Opel Astra H | Dijagnostika i provera parametara" type="button">
-                <img alt="Opel Astra H – Dijagnostika i provera parametara" data-full="slike/slika8.jpg" height="746" loading="lazy" src="slike/mini/slika8.jpg" width="560" />
+                <img alt="Opel Astra H – Dijagnostika i provera parametara" data-full="slike/slika8.jpg" height="746" loading="lazy" src="slike/mini/slika8.webp" width="560" />
               </button>
               <figcaption>
                 <b>Opel Astra H</b>
@@ -252,7 +252,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Opel Astra H 1.7 CDTi | Stage 1" type="button">
-                <img alt="Opel Astra H 1.7 CDTi – Stage 1" data-full="slike/slika9.jpg" height="746" loading="lazy" src="slike/mini/slika9.jpg" width="560" />
+                <img alt="Opel Astra H 1.7 CDTi – Stage 1" data-full="slike/slika9.jpg" height="746" loading="lazy" src="slike/mini/slika9.webp" width="560" />
               </button>
               <figcaption>
                 <b>Opel Astra H 1.7 CDTi</b>
@@ -261,7 +261,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: BMW 118d | EGR/DPF OFF" type="button">
-                <img alt="BMW 118d – EGR/DPF OFF" data-full="slike/slika10.jpg" height="746" loading="lazy" src="slike/mini/slika10.jpg" width="560" />
+                <img alt="BMW 118d – EGR/DPF OFF" data-full="slike/slika10.jpg" height="746" loading="lazy" src="slike/mini/slika10.webp" width="560" />
               </button>
               <figcaption>
                 <b>BMW 118d</b>
@@ -270,7 +270,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Ford Focus 1.6 TDCi | EGR/DPF OFF" type="button">
-                <img alt="Ford Focus 1.6 TDCi – EGR/DPF OFF" data-full="slike/slika11.jpg" height="746" loading="lazy" src="slike/mini/slika11.jpg" width="560" />
+                <img alt="Ford Focus 1.6 TDCi – EGR/DPF OFF" data-full="slike/slika11.jpg" height="746" loading="lazy" src="slike/mini/slika11.webp" width="560" />
               </button>
               <figcaption>
                 <b>Ford Focus 1.6 TDCi</b>
@@ -279,7 +279,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Passat B6 2.0 TDI BMP | Stage 1" type="button">
-                <img alt="VW Passat B6 2.0 TDI BMP – Stage 1" data-full="slike/slika12.jpg" height="746" loading="lazy" src="slike/mini/slika12.jpg" width="560" />
+                <img alt="VW Passat B6 2.0 TDI BMP – Stage 1" data-full="slike/slika12.jpg" height="746" loading="lazy" src="slike/mini/slika12.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Passat B6 2.0 TDI BMP</b>
@@ -288,7 +288,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Golf VI 2.0 TDI | Stage 1" type="button">
-                <img alt="VW Golf VI 2.0 TDI – Stage 1" data-full="slike/slika13.jpg" height="746" loading="lazy" src="slike/mini/slika13.jpg" width="560" />
+                <img alt="VW Golf VI 2.0 TDI – Stage 1" data-full="slike/slika13.jpg" height="746" loading="lazy" src="slike/mini/slika13.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Golf VI 2.0 TDI</b>
@@ -297,7 +297,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Passat B6 2.0 TDI BKP | EGR OFF" type="button">
-                <img alt="VW Passat B6 2.0 TDI BKP – EGR OFF" data-full="slike/slika14.jpg" height="746" loading="lazy" src="slike/mini/slika14.jpg" width="560" />
+                <img alt="VW Passat B6 2.0 TDI BKP – EGR OFF" data-full="slike/slika14.jpg" height="746" loading="lazy" src="slike/mini/slika14.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Passat B6 2.0 TDI BKP</b>
@@ -306,7 +306,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Golf V 1.9 TDI | EGR OFF" type="button">
-                <img alt="VW Golf V 1.9 TDI – EGR OFF" data-full="slike/slika15.jpg" height="746" loading="lazy" src="slike/mini/slika15.jpg" width="560" />
+                <img alt="VW Golf V 1.9 TDI – EGR OFF" data-full="slike/slika15.jpg" height="746" loading="lazy" src="slike/mini/slika15.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Golf V 1.9 TDI</b>
@@ -315,7 +315,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Fiat Punto Evo 1.3 MultiJet | EGR/DPF Off" type="button">
-                <img alt="Fiat Punto Evo 1.3 MultiJet – EGR/DPF Off" data-full="slike/slika16.jpg" height="746" loading="lazy" src="slike/mini/slika16.jpg" width="560" />
+                <img alt="Fiat Punto Evo 1.3 MultiJet – EGR/DPF Off" data-full="slike/slika16.jpg" height="746" loading="lazy" src="slike/mini/slika16.webp" width="560" />
               </button>
               <figcaption>
                 <b>Fiat Punto Evo 1.3 MultiJet</b>
@@ -324,7 +324,7 @@
             </figure>
             <figure class="shot" data-category="dijagnostika">
               <button aria-label="Povećaj sliku: Mercedes W203 | Vraćanje EEPROM memorije na fabričke vrednosti radi adaptacije na novo vozilo" type="button">
-                <img alt="Mercedes W203 – Vraćanje EEPROM memorije na fabričke vrednosti radi adaptacije na novo vozilo" data-full="slike/slika17.jpg" height="746" loading="lazy" src="slike/mini/slika17.jpg" width="560" />
+                <img alt="Mercedes W203 – Vraćanje EEPROM memorije na fabričke vrednosti radi adaptacije na novo vozilo" data-full="slike/slika17.jpg" height="746" loading="lazy" src="slike/mini/slika17.webp" width="560" />
               </button>
               <figcaption>
                 <b>Mercedes W203</b>
@@ -333,7 +333,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Golf IV 1.9 TDI | HardCut Rev Limiter" type="button">
-                <img alt="VW Golf IV 1.9 TDI – HardCut Rev Limiter" data-full="slike/slika18.jpg" height="746" loading="lazy" src="slike/mini/slika18.jpg" width="560" />
+                <img alt="VW Golf IV 1.9 TDI – HardCut Rev Limiter" data-full="slike/slika18.jpg" height="746" loading="lazy" src="slike/mini/slika18.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Golf IV 1.9 TDI</b>
@@ -342,7 +342,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Passat B6 2.0 TDI BMP | ECU Clone" type="button">
-                <img alt="VW Passat B6 2.0 TDI BMP – ECU Clone" data-full="slike/slika19.jpg" height="746" loading="lazy" src="slike/mini/slika19.jpg" width="560" />
+                <img alt="VW Passat B6 2.0 TDI BMP – ECU Clone" data-full="slike/slika19.jpg" height="746" loading="lazy" src="slike/mini/slika19.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Passat B6 2.0 TDI BMP</b>
@@ -351,7 +351,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Audi A6 2.5 TDI | Stage 1" type="button">
-                <img alt="Audi A6 2.5 TDI – Stage 1" data-full="slike/slika20.jpg" height="746" loading="lazy" src="slike/mini/slika20.jpg" width="560" />
+                <img alt="Audi A6 2.5 TDI – Stage 1" data-full="slike/slika20.jpg" height="746" loading="lazy" src="slike/mini/slika20.webp" width="560" />
               </button>
               <figcaption>
                 <b>Audi A6 2.5 TDI</b>
@@ -360,7 +360,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Škoda Octavia 1.9 TDI | EGR OFF" type="button">
-                <img alt="Škoda Octavia 1.9 TDI – EGR OFF" data-full="slike/slika21.jpg" height="746" loading="lazy" src="slike/mini/slika21.jpg" width="560" />
+                <img alt="Škoda Octavia 1.9 TDI – EGR OFF" data-full="slike/slika21.jpg" height="746" loading="lazy" src="slike/mini/slika21.webp" width="560" />
               </button>
               <figcaption>
                 <b>Škoda Octavia 1.9 TDI</b>
@@ -369,7 +369,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Citroen C5 2.0 HDI | EGR/FAP OFF" type="button">
-                <img alt="Citroen C5 2.0 HDI – EGR/FAP OFF" data-full="slike/slika22.jpg" height="746" loading="lazy" src="slike/mini/slika22.jpg" width="560" />
+                <img alt="Citroen C5 2.0 HDI – EGR/FAP OFF" data-full="slike/slika22.jpg" height="746" loading="lazy" src="slike/mini/slika22.webp" width="560" />
               </button>
               <figcaption>
                 <b>Citroen C5 2.0 HDI</b>
@@ -378,7 +378,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Audi A3 2.0 TDI | EGR/DPF OFF" type="button">
-                <img alt="Audi A3 2.0 TDI – EGR/DPF OFF" data-full="slike/slika23.jpg" height="746" loading="lazy" src="slike/mini/slika23.jpg" width="560" />
+                <img alt="Audi A3 2.0 TDI – EGR/DPF OFF" data-full="slike/slika23.jpg" height="746" loading="lazy" src="slike/mini/slika23.webp" width="560" />
               </button>
               <figcaption>
                 <b>Audi A3 2.0 TDI</b>
@@ -387,7 +387,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Opel Zafira 1.9 CDTi | EGR OFF" type="button">
-                <img alt="Opel Zafira 1.9 CDTi – EGR OFF" data-full="slike/slika24.jpg" height="746" loading="lazy" src="slike/mini/slika24.jpg" width="560" />
+                <img alt="Opel Zafira 1.9 CDTi – EGR OFF" data-full="slike/slika24.jpg" height="746" loading="lazy" src="slike/mini/slika24.webp" width="560" />
               </button>
               <figcaption>
                 <b>Opel Zafira 1.9 CDTi</b>
@@ -396,7 +396,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Fiat Punto Evo 1.3 MultiJet | EGR/DPF Off" type="button">
-                <img alt="Fiat Punto Evo 1.3 MultiJet – EGR/DPF Off" data-full="slike/slika25.jpg" height="746" loading="lazy" src="slike/mini/slika25.jpg" width="560" />
+                <img alt="Fiat Punto Evo 1.3 MultiJet – EGR/DPF Off" data-full="slike/slika25.jpg" height="746" loading="lazy" src="slike/mini/slika25.webp" width="560" />
               </button>
               <figcaption>
                 <b>Fiat Punto Evo 1.3 MultiJet</b>
@@ -405,7 +405,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Fiat Doblo 1.3 MultiJet | DPF Off" type="button">
-                <img alt="Fiat Doblo 1.3 MultiJet – DPF Off" data-full="slike/slika26.jpg" height="746" loading="lazy" src="slike/mini/slika26.jpg" width="560" />
+                <img alt="Fiat Doblo 1.3 MultiJet – DPF Off" data-full="slike/slika26.jpg" height="746" loading="lazy" src="slike/mini/slika26.webp" width="560" />
               </button>
               <figcaption>
                 <b>Fiat Doblo 1.3 MultiJet</b>
@@ -414,7 +414,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Polo 1.9 TDI | Stage 1" type="button">
-                <img alt="VW Polo 1.9 TDI – Stage 1" data-full="slike/slika27.jpg" height="746" loading="lazy" src="slike/mini/slika27.jpg" width="560" />
+                <img alt="VW Polo 1.9 TDI – Stage 1" data-full="slike/slika27.jpg" height="746" loading="lazy" src="slike/mini/slika27.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Polo 1.9 TDI</b>
@@ -423,7 +423,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Škoda Yeti 2.0 TDI | Stage 1" type="button">
-                <img alt="Škoda Yeti 2.0 TDI – Stage 1" data-full="slike/slika28.jpg" height="746" loading="lazy" src="slike/mini/slika28.jpg" width="560" />
+                <img alt="Škoda Yeti 2.0 TDI – Stage 1" data-full="slike/slika28.jpg" height="746" loading="lazy" src="slike/mini/slika28.webp" width="560" />
               </button>
               <figcaption>
                 <b>Škoda Yeti 2.0 TDI</b>
@@ -432,7 +432,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Peugeot 307 1.6 HDI | DPF OFF" type="button">
-                <img alt="Peugeot 307 1.6 HDI – DPF OFF" data-full="slike/slika29.jpg" height="746" loading="lazy" src="slike/mini/slika29.jpg" width="560" />
+                <img alt="Peugeot 307 1.6 HDI – DPF OFF" data-full="slike/slika29.jpg" height="746" loading="lazy" src="slike/mini/slika29.webp" width="560" />
               </button>
               <figcaption>
                 <b>Peugeot 307 1.6 HDI</b>
@@ -441,7 +441,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Suzuki Swift 1.2 | CAT OFF" type="button">
-                <img alt="Suzuki Swift 1.2 – CAT OFF" data-full="slike/slika30.jpg" height="746" loading="lazy" src="slike/mini/slika30.jpg" width="560" />
+                <img alt="Suzuki Swift 1.2 – CAT OFF" data-full="slike/slika30.jpg" height="746" loading="lazy" src="slike/mini/slika30.webp" width="560" />
               </button>
               <figcaption>
                 <b>Suzuki Swift 1.2</b>
@@ -450,7 +450,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Tiguan 2.0 TDI | DPF OFF" type="button">
-                <img alt="VW Tiguan 2.0 TDI – DPF OFF" data-full="slike/slika31.jpg" height="746" loading="lazy" src="slike/mini/slika31.jpg" width="560" />
+                <img alt="VW Tiguan 2.0 TDI – DPF OFF" data-full="slike/slika31.jpg" height="746" loading="lazy" src="slike/mini/slika31.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Tiguan 2.0 TDI</b>
@@ -459,7 +459,7 @@
             </figure>
             <figure class="shot" data-category="dijagnostika">
               <button aria-label="Povećaj sliku: Mercedes Viano | Provera vozila pre kupovine" type="button">
-                <img alt="Mercedes Viano – Provera vozila pre kupovine" data-full="slike/slika32.jpg" height="746" loading="lazy" src="slike/mini/slika32.jpg" width="560" />
+                <img alt="Mercedes Viano – Provera vozila pre kupovine" data-full="slike/slika32.jpg" height="746" loading="lazy" src="slike/mini/slika32.webp" width="560" />
               </button>
               <figcaption>
                 <b>Mercedes Viano</b>
@@ -468,7 +468,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Passat B6 1.9 TDI | IMMO OFF" type="button">
-                <img alt="VW Passat B6 1.9 TDI – IMMO OFF" data-full="slike/slika33.jpg" height="746" loading="lazy" src="slike/mini/slika33.jpg" width="560" />
+                <img alt="VW Passat B6 1.9 TDI – IMMO OFF" data-full="slike/slika33.jpg" height="746" loading="lazy" src="slike/mini/slika33.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Passat B6 1.9 TDI</b>
@@ -477,7 +477,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Citroen C4 Cactus 1.6 BlueHDI | DPF OFF" type="button">
-                <img alt="Citroen C4 Cactus 1.6 BlueHDI – DPF OFF" data-full="slike/slika34.jpg" height="746" loading="lazy" src="slike/mini/slika34.jpg" width="560" />
+                <img alt="Citroen C4 Cactus 1.6 BlueHDI – DPF OFF" data-full="slike/slika34.jpg" height="746" loading="lazy" src="slike/mini/slika34.webp" width="560" />
               </button>
               <figcaption>
                 <b>Citroen C4 Cactus 1.6 BlueHDI</b>
@@ -486,7 +486,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: BMW 320d E90 | DPF OFF" type="button">
-                <img alt="BMW 320d E90 – DPF OFF" data-full="slike/slika35.jpg" height="746" loading="lazy" src="slike/mini/slika35.jpg" width="560" />
+                <img alt="BMW 320d E90 – DPF OFF" data-full="slike/slika35.jpg" height="746" loading="lazy" src="slike/mini/slika35.webp" width="560" />
               </button>
               <figcaption>
                 <b>BMW 320d E90</b>
@@ -495,7 +495,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: BMW 116d F20 | Stage 1" type="button">
-                <img alt="BMW 116d F20 – Stage 1" data-full="slike/slika36.jpg" height="746" loading="lazy" src="slike/mini/slika36.jpg" width="560" />
+                <img alt="BMW 116d F20 – Stage 1" data-full="slike/slika36.jpg" height="746" loading="lazy" src="slike/mini/slika36.webp" width="560" />
               </button>
               <figcaption>
                 <b>BMW 116d F20</b>
@@ -504,7 +504,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Fiat Qubo 1.3 MultiJet | DPF OFF" type="button">
-                <img alt="Fiat Qubo 1.3 MultiJet – DPF OFF" data-full="slike/slika37.jpg" height="746" loading="lazy" src="slike/mini/slika37.jpg" width="560" />
+                <img alt="Fiat Qubo 1.3 MultiJet – DPF OFF" data-full="slike/slika37.jpg" height="746" loading="lazy" src="slike/mini/slika37.webp" width="560" />
               </button>
               <figcaption>
                 <b>Fiat Qubo 1.3 MultiJet</b>
@@ -513,7 +513,7 @@
             </figure>
             <figure class="shot" data-category="dijagnostika">
               <button aria-label="Povećaj sliku: Porsche Cayenne 4.8 V8 Turbo | Dijagnostika" type="button">
-                <img alt="Porsche Cayenne 4.8 V8 Turbo – Dijagnostika" data-full="slike/slika38.jpg" height="746" loading="lazy" src="slike/mini/slika38.jpg" width="560" />
+                <img alt="Porsche Cayenne 4.8 V8 Turbo – Dijagnostika" data-full="slike/slika38.jpg" height="746" loading="lazy" src="slike/mini/slika38.webp" width="560" />
               </button>
               <figcaption>
                 <b>Porsche Cayenne 4.8 V8 Turbo</b>
@@ -522,7 +522,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Fiat Grande Punto | EGR OFF" type="button">
-                <img alt="Fiat Grande Punto – EGR OFF" data-full="slike/slika39.jpg" height="746" loading="lazy" src="slike/mini/slika39.jpg" width="560" />
+                <img alt="Fiat Grande Punto – EGR OFF" data-full="slike/slika39.jpg" height="746" loading="lazy" src="slike/mini/slika39.webp" width="560" />
               </button>
               <figcaption>
                 <b>Fiat Grande Punto</b>
@@ -531,7 +531,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Fiat Grande Punto | DPF OFF" type="button">
-                <img alt="Fiat Grande Punto – DPF OFF" data-full="slike/slika40.jpg" height="746" loading="lazy" src="slike/mini/slika40.jpg" width="560" />
+                <img alt="Fiat Grande Punto – DPF OFF" data-full="slike/slika40.jpg" height="746" loading="lazy" src="slike/mini/slika40.webp" width="560" />
               </button>
               <figcaption>
                 <b>Fiat Grande Punto</b>
@@ -540,7 +540,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: VW Tiguan 2.0 TDI | EGR/DPF/AdBlue OFF" type="button">
-                <img alt="VW Tiguan 2.0 TDI – EGR/DPF/AdBlue OFF" data-full="slike/slika41.jpg" height="746" loading="lazy" src="slike/mini/slika41.jpg" width="560" />
+                <img alt="VW Tiguan 2.0 TDI – EGR/DPF/AdBlue OFF" data-full="slike/slika41.jpg" height="746" loading="lazy" src="slike/mini/slika41.webp" width="560" />
               </button>
               <figcaption>
                 <b>VW Tiguan 2.0 TDI</b>
@@ -549,7 +549,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Peugeot 308 1.6 HDI | DPF OFF" type="button">
-                <img alt="Peugeot 308 1.6 HDI – DPF OFF" data-full="slike/slika42.jpg" height="746" loading="lazy" src="slike/mini/slika42.jpg" width="560" />
+                <img alt="Peugeot 308 1.6 HDI – DPF OFF" data-full="slike/slika42.jpg" height="746" loading="lazy" src="slike/mini/slika42.webp" width="560" />
               </button>
               <figcaption>
                 <b>Peugeot 308 1.6 HDI</b>
@@ -558,7 +558,7 @@
             </figure>
             <figure class="shot" data-category="dijagnostika">
               <button aria-label="Povećaj sliku: Citroen C5 x7 | Reparacija komandi klime" type="button">
-                <img alt="Citroen C5 x7 – Reparacija komandi klime" data-full="slike/slika43.jpg" height="746" loading="lazy" src="slike/mini/slika43.jpg" width="560" />
+                <img alt="Citroen C5 x7 – Reparacija komandi klime" data-full="slike/slika43.jpg" height="746" loading="lazy" src="slike/mini/slika43.webp" width="560" />
               </button>
               <figcaption>
                 <b>Citroen C5 x7</b>
@@ -567,7 +567,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Škoda Yeti 2.0 TDI | EGR OFF" type="button">
-                <img alt="Škoda Yeti 2.0 TDI – EGR OFF" data-full="slike/slika44.jpg" height="746" loading="lazy" src="slike/mini/slika44.jpg" width="560" />
+                <img alt="Škoda Yeti 2.0 TDI – EGR OFF" data-full="slike/slika44.jpg" height="746" loading="lazy" src="slike/mini/slika44.webp" width="560" />
               </button>
               <figcaption>
                 <b>Škoda Yeti 2.0 TDI</b>
@@ -576,7 +576,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Dacia Dokker 1.5 dCi | DPF OFF" type="button">
-                <img alt="Dacia Dokker 1.5 dCi – DPF OFF" data-full="slike/slika45.jpg" height="746" loading="lazy" src="slike/mini/slika45.jpg" width="560" />
+                <img alt="Dacia Dokker 1.5 dCi – DPF OFF" data-full="slike/slika45.jpg" height="746" loading="lazy" src="slike/mini/slika45.webp" width="560" />
               </button>
               <figcaption>
                 <b>Dacia Dokker 1.5 dCi</b>
@@ -585,7 +585,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: BMW 118d E87 | Stage 1" type="button">
-                <img alt="BMW 118d E87 – Stage 1" data-full="slike/slika46.jpg" height="746" loading="lazy" src="slike/mini/slika46.jpg" width="560" />
+                <img alt="BMW 118d E87 – Stage 1" data-full="slike/slika46.jpg" height="746" loading="lazy" src="slike/mini/slika46.webp" width="560" />
               </button>
               <figcaption>
                 <b>BMW 118d E87</b>
@@ -594,7 +594,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Citroen C4 1.6 BlueHDi | DPF OFF" type="button">
-                <img alt="Citroen C4 1.6 BlueHDi – DPF OFF" data-full="slike/slika47.jpg" height="746" loading="lazy" src="slike/mini/slika47.jpg" width="560" />
+                <img alt="Citroen C4 1.6 BlueHDi – DPF OFF" data-full="slike/slika47.jpg" height="746" loading="lazy" src="slike/mini/slika47.webp" width="560" />
               </button>
               <figcaption>
                 <b>Citroen C4 1.6 BlueHDi</b>
@@ -603,7 +603,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Peugeot 208 1.4 HDi | DPF OFF" type="button">
-                <img alt="Peugeot 208 1.4 HDi | DPF OFF" data-full="slike/slika48.jpg" height="746" loading="lazy" src="slike/mini/slika48.jpg" width="560" />
+                <img alt="Peugeot 208 1.4 HDi | DPF OFF" data-full="slike/slika48.jpg" height="746" loading="lazy" src="slike/mini/slika48.webp" width="560" />
               </button>
               <figcaption>
                 <b>Peugeot 208 1.4 HDi</b>
@@ -612,7 +612,7 @@
             </figure>
             <figure class="shot" data-category="dijagnostika">
               <button aria-label="Povećaj sliku: Peugeot 208 1.6 HDi | Ažuriranje mapa" type="button">
-                <img alt="Peugeot 208 1.6 HDi – Ažuriranje mapa" data-full="slike/slika49.jpg" height="746" loading="lazy" src="slike/mini/slika49.jpg" width="560" />
+                <img alt="Peugeot 208 1.6 HDi – Ažuriranje mapa" data-full="slike/slika49.jpg" height="746" loading="lazy" src="slike/mini/slika49.webp" width="560" />
               </button>
               <figcaption>
                 <b>Peugeot 208 1.6 HDi</b>
@@ -621,7 +621,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Toyota Verso 1.6 D4D | EGR/DPF OFF" type="button">
-                <img alt="Toyota Verso 1.6 D4D – EGR/DPF OFF" data-full="slike/slika50.jpg" height="746" loading="lazy" src="slike/mini/slika50.jpg" width="560" />
+                <img alt="Toyota Verso 1.6 D4D – EGR/DPF OFF" data-full="slike/slika50.jpg" height="746" loading="lazy" src="slike/mini/slika50.webp" width="560" />
               </button>
               <figcaption>
                 <b>Toyota Verso 1.6 D4D</b>
@@ -630,7 +630,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Peugeot Expert 2.0 HDi | EGR OFF" type="button">
-                <img alt="Peugeot Expert 2.0 HDi – EGR OFF" data-full="slike/slika51.jpg" height="746" loading="lazy" src="slike/mini/slika51.jpg" width="560" />
+                <img alt="Peugeot Expert 2.0 HDi – EGR OFF" data-full="slike/slika51.jpg" height="746" loading="lazy" src="slike/mini/slika51.webp" width="560" />
               </button>
               <figcaption>
                 <b>Peugeot Expert 2.0 HDi</b>
@@ -639,7 +639,7 @@
             </figure>
             <figure class="shot" data-category="dijagnostika">
               <button aria-label="Povećaj sliku: Peugeot Expert 2.0 HDi | Zamena BSM modula" type="button">
-                <img alt="Peugeot Expert 2.0 HDi – Zamena BSM modula" data-full="slike/slika52.jpg" height="746" loading="lazy" src="slike/mini/slika52.jpg" width="560" />
+                <img alt="Peugeot Expert 2.0 HDi – Zamena BSM modula" data-full="slike/slika52.jpg" height="746" loading="lazy" src="slike/mini/slika52.webp" width="560" />
               </button>
               <figcaption>
                 <b>Peugeot Expert 2.0 HDi </b>
@@ -648,7 +648,7 @@
             </figure>
             <figure class="shot" data-category="dijagnostika">
               <button aria-label="Povećaj sliku: Fiat Stilo 1.6 | Reparacija računara" type="button">
-                <img alt="Fiat Stilo 1.6 – Reparacija računara" data-full="slike/slika53.jpg" height="746" loading="lazy" src="slike/mini/slika53.jpg" width="560" />
+                <img alt="Fiat Stilo 1.6 – Reparacija računara" data-full="slike/slika53.jpg" height="746" loading="lazy" src="slike/mini/slika53.webp" width="560" />
               </button>
               <figcaption>
                 <b>Fiat Stilo 1.6</b>
@@ -657,7 +657,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Ford S-Max 2.0 HDi | EGR/DPF OFF" type="button">
-                <img alt="Ford S-Max 2.0 HDi – EGR/DPF OFF" data-full="slike/slika54.jpg" height="746" loading="lazy" src="slike/mini/slika54.jpg" width="560" />
+                <img alt="Ford S-Max 2.0 HDi – EGR/DPF OFF" data-full="slike/slika54.jpg" height="746" loading="lazy" src="slike/mini/slika54.webp" width="560" />
               </button>
               <figcaption>
                 <b>Ford S-Max 2.0 HDi</b>
@@ -666,7 +666,7 @@
             </figure>
             <figure class="shot" data-category="ecu">
               <button aria-label="Povećaj sliku: Fiat Panda 1.3 mJet 4x4 | DPF OFF" type="button">
-                <img alt="Fiat Panda 1.3 mJet 4x4 – DPF OFF" data-full="slike/slika55.jpg" height="746" loading="lazy" src="slike/mini/slika55.jpg" width="560" />
+                <img alt="Fiat Panda 1.3 mJet 4x4 – DPF OFF" data-full="slike/slika55.jpg" height="746" loading="lazy" src="slike/mini/slika55.webp" width="560" />
               </button>
               <figcaption><b>Fiat Panda 1.3 mJet 4x4</b><span>DPF OFF</span></figcaption>
             </figure>
@@ -686,6 +686,7 @@
             <span></span>
             <small></small>
           </div>
+          <div id="portfolio-thumbs" class="portfolio-thumbs" translate="no"></div>
         </div>
         <button aria-label="Zatvori" class="lb-btn lb-close" type="button">
           <svg aria-hidden="true" class="i">

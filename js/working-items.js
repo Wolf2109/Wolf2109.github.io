@@ -18,7 +18,10 @@ document.addEventListener('DOMContentLoaded', async () => {
         });
         if (!res.ok) throw new Error(res.status);
         const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
-        const items = [...doc.querySelectorAll('.shot')].reverse().slice(0, 10);
+        const shots = [...doc.querySelectorAll('#gallery figure.shot')];
+        const count = document.getElementById('publishedWorksCount');
+        if (count) count.textContent = String(shots.length);
+        const items = shots.reverse().slice(0, 10);
         if (!items.length) return;
         const frag = document.createDocumentFragment();
         items.forEach(f => {
@@ -33,6 +36,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             im.width = 560;
             im.height = 746;
             im.loading = 'lazy';
+            im.addEventListener('error', () => {
+                if (img.dataset.full) im.src = img.dataset.full;
+            }, { once: true });
             const b = document.createElement('b');
             b.textContent = f.querySelector('figcaption b').textContent;
             const s = document.createElement('span');
