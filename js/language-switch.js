@@ -419,7 +419,11 @@
             "Nazad na vrh": "Back to top",
             "Prikaz dostupnih usluga": "Available services",
             "Broj objavljenih radova": "Number of published projects",
-            "Proverite vozilo": "Check your vehicle"
+            "Proverite vozilo": "Check your vehicle",
+            "Strana nije pronađena": "Page not found",
+            "Adresa koju ste otvorili ne postoji ili je premeštena.": "The address you accessed does not exist or has been moved.",
+            "Vratite se na početnu stranu ili pogledajte usluge i cenovnik. Ako vam treba termin, pozovite": "Return to the home page or view the services and price list. If you need an appointment, please call.",
+            "Proverene mape": "Verified maps"
         },
         "attrs": {
             "placeholder": {
