@@ -724,7 +724,7 @@
           <header class="adl-chat-header">
             <div class="adl-chat-avatar">
               <img
-                src="./slike/icon-512.png"
+                src="/slike/icon-512.png"
                 alt="Auto Dijagnostika Lazarević Logo"
                 style="width:100%;height:100%;object-fit:contain;border-radius:15px;"
               >
@@ -1040,7 +1040,7 @@
       formButton.className =
         "adl-chat-action adl-chat-contact-form-link";
 
-      formButton.href = "./kontakt.html";
+      formButton.href = "/kontakt.html";
       formButton.textContent = cardInfo.form;
 
       card.appendChild(formButton);
@@ -1059,13 +1059,13 @@
       const pricing = document.createElement("a");
 
       pricing.className = "adl-chat-action secondary";
-      pricing.href = "./cenovnik.html";
+      pricing.href = "/cenovnik.html";
       pricing.textContent = links.pricing;
 
       const contact = document.createElement("a");
 
       contact.className = "adl-chat-action secondary";
-      contact.href = "./kontakt.html";
+      contact.href = "/kontakt.html";
       contact.textContent = links.contact;
 
       const call = document.createElement("a");

@@ -1,6 +1,9 @@
 (() => {
     const DATA = {
         "tr": {
+            "Strana nije pronađena": "Page not found",
+            "Adresa koju ste otvorili ne postoji ili je premeštena.": "The address you opened does not exist or has been moved.",
+            "Vratite se na početnu stranu ili pogledajte usluge i cenovnik. Ako vam treba termin, pozovite": "Return to the home page or view our services and pricing. To book an appointment, call",
             "Cene usluga": "Service prices",
             "Jasna cena pre intervencije": "A clear price before any work",
             "Orijentacione cene. Tačnu ponudu dobijate nakon dijagnostike.": "Indicative prices. You get an exact quote after diagnostics.",
@@ -419,11 +422,7 @@
             "Nazad na vrh": "Back to top",
             "Prikaz dostupnih usluga": "Available services",
             "Broj objavljenih radova": "Number of published projects",
-            "Proverite vozilo": "Check your vehicle",
-            "Strana nije pronađena": "Page not found",
-            "Adresa koju ste otvorili ne postoji ili je premeštena.": "The address you accessed does not exist or has been moved.",
-            "Vratite se na početnu stranu ili pogledajte usluge i cenovnik. Ako vam treba termin, pozovite": "Return to the home page or view the services and price list. If you need an appointment, please call.",
-            "Proverene mape": "Verified maps"
+            "Proverite vozilo": "Check your vehicle"
         },
         "attrs": {
             "placeholder": {
