@@ -67,7 +67,7 @@
 
         egr: "Usluge vezane za EGR obuhvataju dijagnostiku sistema, proveru grešaka i dostupne softverske intervencije u skladu sa vozilom i važećim propisima. Početna cena navedene softverske usluge je od 7.000 RSD.",
 
-        adblue: "AdBlue/SCR dijagnostika obuhvata proveru grešaka i parametara sistema, kao i procenu potrebne softverske intervencije. Početna cena navedene softverske usluge je od 18.000 RSD.",
+        adblue: "AdBlue/SCR dijagnostika obuhvata proveru grešaka i parametara sistema, kao i procenu potrebne softverske intervencije. Početna cena navedene softverske usluge je od 118.000 RSD.",
 
         stage1: "Stage 1 je softverska optimizacija ECU mape prilagođena konkretnom motoru i vozilu. Cilj je optimizacija performansi uz uvažavanje tehničkog stanja vozila i ograničenja komponenti. Početna cena je od 12.000 RSD.",
 
@@ -114,7 +114,7 @@
 
         egr_symptoms: "Problemi sa EGR sistemom mogu se ispoljiti kroz neravnomeran rad, slabiju vuču, dimljenje ili grešku motora, ali isti simptomi mogu imati i druge uzroke. Pre odluke o popravci potrebno je očitati greške i proveriti rad sistema. Usluge vezane za EGR počinju od 7.000 RSD, u zavisnosti od vozila i obima posla.",
 
-        adblue_symptoms: "Upozorenja AdBlue/SCR sistema mogu biti povezana sa kvalitetom ili nivoom tečnosti, pumpom, grejačem, NOx senzorom, doziranjem ili drugim komponentama. Potrebno je očitati konkretne kodove i proveriti parametre sistema. Početna cena navedene softverske usluge je od 18.000 RSD; konačna procena zavisi od vozila i nalaza.",
+        adblue_symptoms: "Upozorenja AdBlue/SCR sistema mogu biti povezana sa kvalitetom ili nivoom tečnosti, pumpom, grejačem, NOx senzorom, doziranjem ili drugim komponentama. Potrebno je očitati konkretne kodove i proveriti parametre sistema. Početna cena navedene softverske usluge je od 118.000 RSD; konačna procena zavisi od vozila i nalaza.",
 
         nox_sensor: "NOx senzor je deo sistema za kontrolu emisije i može izazvati upozorenja SCR/AdBlue sistema ako prijavljuje neispravne vrednosti. Pre zamene preporučujemo proveru kodova, instalacije i dostupnih parametara. Rad na podržanim senzorima počinje od 4.000 RSD, zavisno od vozila i potrebnog posla.",
 
@@ -211,7 +211,7 @@
 
         egr: "EGR-related services include system diagnostics, fault checking, and available software work depending on the vehicle and applicable regulations. Starting price for the listed software service: 7,000 RSD.",
 
-        adblue: "AdBlue/SCR diagnostics includes checking fault codes and system parameters and assessing the required software work. Starting price for the listed software service: 18,000 RSD.",
+        adblue: "AdBlue/SCR diagnostics includes checking fault codes and system parameters and assessing the required software work. Starting price for the listed software service: 118,000 RSD.",
 
         stage1: "Stage 1 is ECU software optimisation tailored to the specific engine and vehicle. The goal is to optimise performance while considering the vehicle's technical condition and component limits. Starting price: 12,000 RSD.",
 
@@ -258,7 +258,7 @@
 
         egr_symptoms: "EGR issues may cause rough running, reduced power, smoke, or an engine warning, but these symptoms can have other causes too. We recommend checking the codes and system operation before deciding on a repair. EGR-related services start at 7,000 RSD, depending on the vehicle and work required.",
 
-        adblue_symptoms: "AdBlue/SCR warnings may be related to fluid quality or level, the pump, heater, NOx sensor, dosing system, or other components. The specific codes and system data should be checked. The listed software service starts at 18,000 RSD; the final assessment depends on the vehicle and findings.",
+        adblue_symptoms: "AdBlue/SCR warnings may be related to fluid quality or level, the pump, heater, NOx sensor, dosing system, or other components. The specific codes and system data should be checked. The listed software service starts at 118,000 RSD; the final assessment depends on the vehicle and findings.",
 
         nox_sensor: "The NOx sensor is part of the emissions-control system and can trigger SCR/AdBlue warnings if it reports incorrect values. Before replacement, the fault codes, wiring, and available data should be checked. Supported sensor services start at 4,000 RSD, depending on the vehicle and work required.",
 
@@ -545,7 +545,7 @@
       intent: "stage1",
       weight: 15,
       keywords: [
-        "stage 1", "stage1", "chip tuning", "chiptuning",
+        "stage 1", "stage1", "stejdž 1", "stejdz 1", "chip tuning", "chiptuning",
         "remap", "remapping", "povecanje snage",
         "optimizacija mape", "tuning", "cipovanje",
         "dodavanje snage"
@@ -555,7 +555,7 @@
       intent: "diagnostics",
       weight: 12,
       keywords: [
-        "dijagnostika", "dijagnostiku", "kompjuterska dijagnostika",
+        "dijagnostika", "dijagnostiku", "diagnostika", "diagnostiku", "dijagnostka", "kompjuterska dijagnostika",
         "citanje gresaka", "brisanje gresaka", "dtc", "obd",
         "check engine", "lampica", "svetli lampica",
         "prikljucivanje", "diagnostics", "diagnostic scan"
@@ -583,7 +583,7 @@
       intent: "symptoms",
       weight: 12,
       keywords: [
-        "ne vuce", "safe mode", "limp mode", "trokira", "dimi",
+        "ne vuce", "slabo vuce", "slaba vuca", "safe mode", "limp mode", "trokira", "dimi",
         "gubi snagu", "tesko pali", "nece da upali", "trza",
         "secka", "pisti", "pustio ulje", "zvizdi turbina",
         "los rad motora", "gubitak snage", "engine problem",
@@ -652,8 +652,9 @@
   function normalizeText(text) {
     if (!text) return "";
 
+    const cyr = Object.fromEntries([..."абвгдђежзијклљмнњопрстћуфхцчџш"].map((c,i)=>[c,["a","b","v","g","d","d","e","z","z","i","j","k","l","lj","m","n","nj","o","p","r","s","t","c","u","f","h","c","c","dz","s"][i]]));
     return String(text)
-      .toLowerCase()
+      .toLowerCase().replace(/[а-шђјљњћџ]/g,c=>cyr[c]||c)
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
       .replace(/đ/g, "d")
@@ -684,13 +685,51 @@
   function matchesAny(text, phrases) {
     return phrases.some(phrase => {
       const normalizedPhrase = normalizeText(phrase);
-      return normalizedPhrase && text.includes(normalizedPhrase);
+      return normalizedPhrase && (" "+text+" ").includes(" "+normalizedPhrase+" ");
     });
   }
 
   /* ==========================================================================
      CHATBOT IMPLEMENTACIJA
      ========================================================================== */
+
+  const MAKES = {vw:"VOLKSWAGEN", volkswagen:"VOLKSWAGEN", golf:"VOLKSWAGEN", passat:"VOLKSWAGEN", polo:"VOLKSWAGEN", mercedes:"MERCEDES", benz:"MERCEDES", chevrolet:"CHEVY", chevy:"CHEVY", bmw:"BMW", audi:"AUDI", skoda:"SKODA", seat:"SEAT", opel:"OPEL", peugeot:"PEUGEOT", citroen:"CITROEN", renault:"RENAULT", dacia:"DACIA", fiat:"FIAT", hyundai:"HYUNDAI", ford:"FORD", toyota:"TOYOTA", kia:"KIA", honda:"HONDA", nissan:"NISSAN", mazda:"MAZDA", volvo:"VOLVO", jeep:"JEEP", suzuki:"SUZUKI", subaru:"SUBARU", mitsubishi:"MITSUBISHI", lexus:"LEXUS", jaguar:"JAGUAR", porsche:"PORSCHE", acura:"ACURA", buick:"BUICK", cadillac:"CADILLAC", chrysler:"CHRYSLER", dodge:"DODGE", gmc:"GMC", infiniti:"INFINITI", lincoln:"LINCOLN", mercury:"MERCURY", pontiac:"PONTIAC", saturn:"SATURN"};
+  function detectMake(norm) { return Object.entries(MAKES).find(([alias])=>matchesAny(norm,[alias]))?.[1] || null; }
+  let dtcPromise;
+  function loadDtc() {
+    if (!dtcPromise) dtcPromise = fetch("./data/dtc-database.json").then(r=>{if(!r.ok)throw Error("DTC HTTP "+r.status);return r.json();}).then(db=>{if(!db.generic||!db.manufacturers)throw Error("Invalid DTC database");return db;}).catch(e=>{dtcPromise=null;throw e;});
+    return dtcPromise;
+  }
+  async function enrichDtc(r) { if(!r.description)return r;try{const res=await fetch('./data/dtc-details-v24/'+r.code.slice(0,3)+'.json');if(res.ok)r.detail=(await res.json())[r.code]?.[r.source];}catch{}return r; }
+  function lookupDtc(db,code,make) {
+    const own = make && db.manufacturers[make]?.[code];
+    const generic = db.generic[code];
+    const candidates = Object.entries(db.manufacturers).filter(([brand,entries])=>brand!=="OTHER" && entries[code]);
+    const makerSpecific = /^[PCBU]1/.test(code) || /^P3[0-3]/.test(code) || /^[BC]2/.test(code);
+    if (own) return {code,description:own,source:make};
+    if (generic && !makerSpecific && !/manufacturer controlled|reserved/i.test(generic)) return {code,description:generic,source:"generic"};
+    if (!make && (candidates.length || makerSpecific)) return {code,needsMake:true};
+    if (make && (candidates.length || makerSpecific) && !own) return {code,missing:true};
+    if (generic && !makerSpecific && !/manufacturer controlled|reserved/i.test(generic)) return {code,description:generic,source:"generic"};
+    return {code,missing:true};
+  }
+  function formatDtc(r,en) {
+    if(r.needsMake) return en ? `For ${r.code}, I need the vehicle make because the meaning varies by manufacturer.` : `Za kod ${r.code} potrebna mi je marka vozila, jer se značenje razlikuje kod proizvođača.`;
+    if(r.missing) return en ? `I couldn't find a reliable definition for ${r.code} for this vehicle.` : `Za ${r.code} nisam pronašao pouzdano značenje za ovo vozilo.`;
+    const description = r.description;
+    return `${r.code}${r.source === "generic" ? "" : " ("+r.source+")"}: ${description}.`;
+  }
+  function faultAdvice(results,en) {
+    const rich=results.filter(r=>r.detail);const l='en';
+    if(rich.length){return rich.map(r=>r.code+': '+(r.detail.safety?.[l]||r.detail.recommended_checks?.[l]?.join('; ')||'')).join('\n')+' '+(en?'Information is provided for guidance. Verify its accuracy and applicability to the specific vehicle.':'Podaci su informativnog karaktera. Njihovu tačnost i primenljivost potrebno je proveriti za konkretno vozilo.');}
+    const d = results.filter(r=>r.description).map(r=>r.description).join(" ").toLowerCase();
+    if (/airbag|restraint|brake|steering/.test(d)) return en ? "Have the affected safety system checked promptly. If braking or steering is impaired, stop safely and arrange assistance." : "Preporučujem što skoriju proveru bezbednosnog sistema. Ako kočnice ili upravljanje ne rade pravilno, zaustavite vozilo na bezbednom mestu.";
+    if (/turbocharger|boost pressure|underboost|overboost/.test(d)) return en ? "Start by comparing requested and actual boost pressure and checking the intake and boost-control system." : "Prvo bi trebalo proveriti zadati i stvarni pritisak punjenja, usisna creva i regulaciju turbine.";
+    if (/particulate filter|soot/.test(d)) return en ? "Check differential pressure, soot load and regeneration history before deciding on repairs." : "Najpre treba proveriti diferencijalni pritisak, količinu čađi i istoriju regeneracija.";
+    if (/exhaust gas recirculation/.test(d)) return en ? "Check EGR operation, requested and actual values and related wiring." : "Treba proveriti rad EGR sistema, zadate i stvarne vrednosti i instalaciju.";
+    if (/fuel rail|fuel pressure/.test(d)) return en ? "Compare requested and actual fuel pressure and check the supply system." : "Treba uporediti zadati i stvarni pritisak goriva i proveriti sistem dovoda.";
+    return en ? "The next step is to check the relevant live data and stored fault conditions." : "Sledeći korak je provera parametara uživo i uslova u kojima je greška nastala.";
+  }
 
   class ChatbotEngine {
     constructor() {
@@ -700,17 +739,21 @@
 
       this.state = {
         lastIntent: null,
-        lastServiceIntent: null
+        lastServiceIntent: null, vehicle: {}, codes: [], pendingCodes: []
       };
 
+      this.busy = false;
+      this.generation = 0;
       this.initDOM();
+      fetch("./data/cenovnik.json").then(r=>{if(!r.ok)throw Error();return r.json();}).then(p=>{this.prices=p;}).catch(()=>{});
       this.bindEvents();
       this.applyLanguage(this.language);
     }
 
     initDOM() {
       this.root = document.createElement("div");
-      this.root.className = "adl-chatbot";
+      this.root.className = "adl-chatbot notranslate";
+      this.root.setAttribute("translate", "no");
 
       this.root.innerHTML = `
         <section
@@ -724,9 +767,9 @@
           <header class="adl-chat-header">
             <div class="adl-chat-avatar">
               <img
-                src="./slike/icon-512.png"
-                alt="Auto Dijagnostika Lazarević Logo"
-                style="width:100%;height:100%;object-fit:contain;border-radius:15px;"
+                src="./slike/logo-mark.png"
+                alt=""
+                style="display:block;width:82%;height:auto;max-height:82%;object-fit:contain;border-radius:0;"
               >
             </div>
 
@@ -739,6 +782,7 @@
               </p>
             </div>
 
+            <button class="adl-chat-reset" type="button" data-chat-reset aria-label="Novi razgovor">↻</button>
             <button
               class="adl-chat-close"
               type="button"
@@ -838,6 +882,7 @@
         .querySelector("[data-chat-close]")
         .addEventListener("click", () => this.closeChat());
 
+      this.root.querySelector("[data-chat-reset]").addEventListener("click", () => this.resetChat());
       this.formEl.addEventListener("submit", event => {
         event.preventDefault();
 
@@ -904,11 +949,14 @@
         });
 
       this.inputEl.placeholder = dict.placeholder;
+      this.inputEl.setAttribute("aria-label", dict.placeholder);
+      this.root.querySelector("[data-chat-reset]").setAttribute("aria-label", this.language === "en" ? "New conversation" : "Novi razgovor");
+      this.root.querySelector("[data-chat-reset]").title = this.language === "en" ? "New conversation" : "Novi razgovor";
+      this.root.querySelector("[data-chat-close]").setAttribute("aria-label", dict.close);
+      this.root.querySelector(".adl-chat-send").setAttribute("aria-label", dict.send);
 
       if (resetHistory && this.hasWelcomed) {
-        this.messagesEl.replaceChildren();
-        this.addMessage(dict.welcome, "bot");
-        this.addQuickReplies();
+        this.resetChat();
       }
     }
 
@@ -954,10 +1002,7 @@
       if (messages.length > 0) {
         const lastMessage = messages[messages.length - 1];
 
-        lastMessage.scrollIntoView({
-          behavior: "smooth",
-          block: "start"
-        });
+        this.messagesEl.scrollTop = this.messagesEl.scrollHeight;
       } else {
         this.messagesEl.scrollTop = this.messagesEl.scrollHeight;
       }
@@ -975,6 +1020,10 @@
       bubble.textContent = text;
 
       row.appendChild(bubble);
+      const time = document.createElement("span");
+      time.className = "adl-chat-time";
+      time.textContent = new Intl.DateTimeFormat(this.language === "en" ? "en-GB" : "sr-RS", {hour:"2-digit",minute:"2-digit"}).format(new Date());
+      row.appendChild(time);
       this.messagesEl.appendChild(row);
 
       this.scrollToBottom();
@@ -1051,6 +1100,7 @@
     }
 
     addActions() {
+      this.messagesEl.querySelectorAll(".adl-chat-actions").forEach(el=>el.remove());
       const links = DICTIONARY[this.language].links;
 
       const row = document.createElement("div");
@@ -1081,7 +1131,11 @@
     }
 
     addQuickReplies() {
-      const quick = DICTIONARY[this.language].quick;
+      this.messagesEl.querySelectorAll(".adl-chat-quick").forEach(el=>el.remove());
+      const en = this.language === "en";
+      const all = DICTIONARY[this.language].quick;
+      const quick = this.state.lastIntent ? all.filter(([key])=>["price","booking","diagnostics"].includes(key)) : all.filter(([key])=>["supported_vehicles","diagnostics","price","booking"].includes(key));
+      quick.push(["dtc_prompt", en ? "🔎 Fault code (DTC)" : "🔎 Kod greške (DTC)"]);
 
       const row = document.createElement("div");
       row.className = "adl-chat-quick";
@@ -1093,8 +1147,9 @@
         button.textContent = label;
 
         button.addEventListener("click", () => {
-          this.addMessage(label, "user");
-          this.processIntent(intentKey);
+          if (this.busy) return;
+          if (intentKey === "dtc_prompt") { this.addMessage(label,"user"); this.addMessage(en ? "Enter a fault code, for example P0299, and your vehicle make." : "Unesite kod greške, npr. P0299, i marku vozila."); return; }
+          this.handleUserMessage(intentKey === "price" ? (en ? "Pricing" : "Cenovnik") : label);
         });
 
         row.appendChild(button);
@@ -1116,12 +1171,14 @@
       const asksPrice = matchesAny(norm, [
         "cena",
         "cene",
+        "cenu",
+        "kolko kosta",
         "cenovnik",
         "koliko kosta",
         "kolika je cena",
         "koliko naplacujete",
         "koliko izadje",
-        "koliko bi kostalo",
+        "koliko bi kostalo", "koliko bi bilo", "koliko onda", "a koliko", "koliko bi kostala",
         "price",
         "pricing",
         "cost",
@@ -1154,7 +1211,7 @@
           rule.keywords.forEach(keyword => {
             const normalizedKeyword = normalizeText(keyword);
 
-            if (normalizedKeyword && norm.includes(normalizedKeyword)) {
+            if (normalizedKeyword && matchesAny(norm, [normalizedKeyword])) {
               score +=
                 rule.weight +
                 Math.min(normalizedKeyword.length / 12, 3);
@@ -1167,6 +1224,8 @@
           }
         });
 
+      if (matchesAny(norm,["garancija","warranty","guarantee"])) return "warranty";
+      if (matchesAny(norm,["radno vreme","working hours","opening hours"])) return "hours";
       if (matchedService) {
         return matchedService;
       }
@@ -1177,7 +1236,7 @@
        */
 
       if (asksPrice) {
-        return this.state.lastServiceIntent || "price";
+        return matchesAny(norm,["cenovnik","pricing","sve cene","price list"]) ? "price" : (this.state.lastServiceIntent || "price");
       }
 
       /*
@@ -1212,7 +1271,7 @@
           rule.keywords.forEach(keyword => {
             const normalizedKeyword = normalizeText(keyword);
 
-            if (normalizedKeyword && norm.includes(normalizedKeyword)) {
+            if (normalizedKeyword && matchesAny(norm, [normalizedKeyword])) {
               score +=
                 rule.weight +
                 Math.min(normalizedKeyword.length / 12, 3);
@@ -1267,12 +1326,102 @@
       return "fallback";
     }
 
-    handleUserMessage(text) {
+    resetChat() {
+      this.generation++;
+      this.busy = false;
+      this.root.querySelector(".adl-chat-send").disabled = false;
+      this.state = {lastIntent:null,lastServiceIntent:null,vehicle:{},codes:[],pendingCodes:[]};
+      this.messagesEl.replaceChildren();
+      this.hasWelcomed = true;
+      this.addMessage(DICTIONARY[this.language].welcome);
+      this.addQuickReplies();
+    }
+
+    async handleUserMessage(text) {
+      if (this.busy) return;
+      this.messagesEl.querySelectorAll(".adl-chat-quick").forEach(el=>el.remove());
       this.addMessage(text, "user");
-
-      const intent = this.analyzeQuery(text);
-
-      this.processIntent(intent, text);
+      const en = this.language === "en", norm = normalizeText(text);
+      const generationAtStart = this.generation;
+      this.busy = true;
+      const sendButton = this.root.querySelector(".adl-chat-send"); sendButton.disabled = true;
+      const indicator = document.createElement("div"); indicator.className = "adl-chat-typing adl-chat-thinking"; indicator.setAttribute("role","status"); indicator.setAttribute("aria-label",en ? "Preparing answer" : "Pripremam odgovor"); indicator.innerHTML = "<span></span><span></span><span></span>"; this.messagesEl.append(indicator); this.scrollToBottom();
+      await new Promise(resolve=>setTimeout(resolve, 320)); indicator.remove();
+      if (generationAtStart !== this.generation) return;
+      this.busy = false; sendButton.disabled = false;
+      const previousMake = this.state.vehicle.make;
+      const make = detectMake(norm);
+      if (make && previousMake && make !== previousMake) {
+        this.state.vehicle = {}; this.state.codes = []; this.state.lastServiceIntent = null; this.state.results = []; this.state.pendingCodes = [];
+      }
+      if (make) this.state.vehicle.make = make;
+      const year = norm.match(/\b(?:19[89]\d|20[0-3]\d)\b/);
+      if (year) this.state.vehicle.year = year[0];
+      const engine = text.match(/\b\d[.,]\d\s*(?:tdi|hdi|dci|cdti|cdi|tsi|tfsi|jtd|tdci|crdi|turbo|dizel|diesel|benzin)?\b/i);
+      if (engine) this.state.vehicle.engine = engine[0].trim();
+      const model = norm.match(/\b(?:golf|passat|polo|octavia|fabia|astra|corsa|insignia|focus|mondeo|megane|clio|scenic|a[1-8]|q[2-8]|[135] series|serija [135]|[ew]\d{2,3})\b(?:\s+[1-8]\b)?/);
+      if (model) this.state.vehicle.model = model[0];
+      const codes = [...new Set((text.toUpperCase().match(/\b[PCBU][0-3][0-9A-F]{3}\b/g)||[]))].slice(0,10);
+      const urgent = matchesAny(norm,["crvena lampica","pritisak ulja","pregreva se","kocnice ne rade","overheating","oil pressure warning","unsafe to drive","brakes failed"]);
+      if (urgent) {this.processIntent("urgent_fault",text); return;}
+      if (codes.length || (make && this.state.pendingCodes.length)) {
+        const selected = codes.length ? codes : this.state.pendingCodes;
+        this.state.codes = selected;
+        this.busy = true;
+        const generation = this.generation;
+        const send = this.root.querySelector(".adl-chat-send"); send.disabled = true;
+        const typing = document.createElement("div"); typing.className = "adl-chat-typing"; typing.textContent = en ? "Searching fault codes…" : "Pretražujem kodove grešaka…"; this.messagesEl.append(typing); this.scrollToBottom();
+        try {
+          const db = await loadDtc();
+          if (generation !== this.generation) return;
+          const results = await Promise.all(selected.map(code=>enrichDtc(lookupDtc(db,code,this.state.vehicle.make))));
+          if(generation!==this.generation)return;
+          this.state.results = results;
+          this.state.pendingCodes = results.filter(r=>r.needsMake).map(r=>r.code);
+          const found = results.filter(r=>r.description);
+          let answer = results.map(r=>formatDtc(r,en)).join("\n\n");
+          if (found.length) answer += "\n\n" + faultAdvice(found,en) + " " + (en ? "The code alone does not confirm a failed part." : "Sam kod ne znači da je određeni deo neispravan.");
+          if (found.length && !this.state.vehicle.model && !this.state.pendingCodes.length) answer += "\n\n" + (en ? "Which model and engine do you have?" : "Koji model i motor je u pitanju?");
+          this.addMessage(answer);
+          this.state.lastIntent = "dtc_code"; this.state.lastServiceIntent = "diagnostics";
+                  } catch (_) {
+          if (generation === this.generation) this.addMessage(en ? "The fault-code database is temporarily unavailable. Please try again or contact us." : "Baza kodova trenutno nije dostupna. Pokušajte ponovo ili nas kontaktirajte.");
+        } finally {
+          typing.remove();
+          if (generation === this.generation) {this.busy=false; send.disabled=false; this.addQuickReplies();}
+        }
+        return;
+      }
+      if (matchesAny(norm,["da li radite sada","radite li sada","da li ste otvoreni","jeste li otvoreni","radite danas","are you open","open now"])) {
+        const parts = new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Belgrade",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
+        const t = Object.fromEntries(parts.map(x=>[x.type,x.value])); const mins = +t.hour*60 + +t.minute;
+        const open = t.weekday === "Sat" ? mins>=540 && mins<720 : t.weekday!=="Sun" && mins>=900 && mins<1200;
+        this.addMessage((en ? (open?"According to our regular hours, we are open now.":"We are currently outside regular opening hours.") : (open?"Prema redovnom radnom vremenu, sada radimo.":"Trenutno smo van redovnog radnog vremena."))+"\n\n"+DICTIONARY[this.language].answers.hours);
+        this.state.lastIntent="hours"; this.addQuickReplies(); return;
+      }
+      if (this.state.results?.some(r=>r.description)) {
+        const known = this.state.results.filter(r=>r.description);
+        if(matchesAny(norm,["moguci uzroci","sta je uzrok","sta moze biti","zasto se javlja","possible causes","what causes it","simptomi","symptoms"])) {const key=matchesAny(norm,["simptomi","symptoms"])?"possible_symptoms":"possible_causes";const l='en';const lines=known.filter(r=>r.detail?.[key]?.[l]?.length).map(r=>r.code+': '+r.detail[key][l].join('; '));if(lines.length){this.addMessage(lines.join('\n')+'\n'+(en?'Possible explanations, not a confirmed fault.':'Mogući problemi, ne potvrđen kvar.'));this.addQuickReplies();return;}}
+        if (matchesAny(norm,["sta da proverim","sta treba proveriti","sta prvo","sta moze biti","sta je uzrok","sta sad","sta dalje","kako da resim","what should i check","what next","what causes it"])) {
+          this.addMessage(faultAdvice(known,en) + " " + (en ? "What symptoms are you experiencing?" : "Koje simptome primećujete pri vožnji?")); this.addQuickReplies(); return;
+        }
+        if (matchesAny(norm,["da li smem da vozim","mogu li da vozim","smem li da vozim","da li je opasno","can i drive","is it safe"])) {
+          this.addMessage(en ? "I cannot confirm that driving is safe from a fault code alone. If there is a red warning, overheating, oil-pressure warning or impaired braking or steering, stop safely and arrange assistance. Otherwise contact us to assess the symptoms before driving further." : "Samo na osnovu koda ne mogu da potvrdim da je vožnja bezbedna. Ako svetli crveno upozorenje, motor se pregreva, nema pritiska ulja ili kočnice ili upravljanje ne rade pravilno, zaustavite se bezbedno. U ostalim slučajevima javite nam simptome radi procene pre nastavka vožnje."); this.addQuickReplies(); return;
+        }
+      }
+      // Preserve question wording and handle separate question clauses independently.
+      const clauses = text.split(/[?;]+/).map(t=>t.trim()).filter(Boolean);
+      const parts = clauses.length>1 ? clauses.slice(0,4) : text.split(/\s+(?=(?:i\s+koliko|i\s+gde|and\s+how much|and\s+where)\b)/i).slice(0,4);
+      for (const part of parts) {
+        let intent = this.analyzeQuery(part);
+        const n=normalizeText(part);
+        if (matchesAny(n,["zakazem","zakazati","termin","appointment","booking"]) && !matchesAny(n,["cena","koliko","price","cost"])) intent="booking";
+        if (intent === "fallback" && (make || year || engine || model)) {
+          const v = Object.values(this.state.vehicle).join(" ");
+          this.addMessage(en ? `Vehicle noted: ${v}. What issue are you experiencing, or which service do you need?` : `Podaci o vozilu: ${v}. Koji problem imate ili koja vam je usluga potrebna?`);
+          this.state.lastIntent="vehicle_details"; this.addQuickReplies();
+        } else this.processIntent(intent,part);
+      }
     }
 
     /* ======================================================================
@@ -1280,7 +1429,7 @@
        ====================================================================== */
 
     getSpecificPriceAnswer(intent) {
-      const prices = {
+      const prices = this.prices || {
         diagnostics: 2000,
         dpf: 8000,
         egr: 7000,
@@ -1314,7 +1463,7 @@
 
       const priceIntent = priceAliases[intent] || intent;
 
-      if (!Object.prototype.hasOwnProperty.call(prices, priceIntent)) {
+      if (!Number.isFinite(prices[priceIntent])) {
         return null;
       }
 
@@ -1385,12 +1534,14 @@
       const asksPrice = matchesAny(norm, [
         "cena",
         "cene",
+        "cenu",
+        "kolko kosta",
         "cenovnik",
         "koliko kosta",
         "kolika je cena",
         "koliko naplacujete",
         "koliko izadje",
-        "koliko bi kostalo",
+        "koliko bi kostalo", "koliko bi bilo", "koliko onda", "a koliko", "koliko bi kostala",
         "price",
         "pricing",
         "cost",
@@ -1406,7 +1557,7 @@
        * odgovaramo cenom te usluge umesto opštim odgovorom.
        */
 
-      if (asksPrice && !["price_variation", "quote_request"].includes(intent)) {
+      if (asksPrice && !["price_variation", "quote_request"].includes(intent) && !matchesAny(norm,["cenovnik","pricing","sve cene","price list"])) {
         const serviceForPrice =
           serviceIntents.includes(intent)
             ? intent
@@ -1421,7 +1572,8 @@
         responseText = answers[intent] || answers.fallback;
       }
 
-      this.addMessage(responseText, "bot");
+      if (intent === "booking" && Object.keys(this.state.vehicle).length) responseText += "\n\n" + (this.language === "en" ? "Vehicle: " : "Vozilo: ") + Object.values(this.state.vehicle).join(" ") + (this.state.codes.length ? " · DTC: " + this.state.codes.join(", ") : "");
+      this.addMessage(responseText || answers.fallback, "bot");
 
       if (["location", "contact"].includes(intent)) {
         this.addContactCard();
@@ -1447,7 +1599,7 @@
         "supported_vehicles"
       ];
 
-      if (intentsWithActions.includes(intent)) {
+      if (["price","booking","mobile","location"].includes(intent) || asksPrice) {
         this.addActions();
       }
 
@@ -1460,6 +1612,7 @@
      ========================================================================== */
 
   const botInstance = new ChatbotEngine();
+  // Pure lookup helpers are kept separate from DOM rendering.
 
   window.ADLChatbot = {
     setLanguage(lang) {

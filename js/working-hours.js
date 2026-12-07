@@ -5,9 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     const status = document.querySelector('.status[data-working-hours]');
     const update = () => {
-        const now = new Date(),
-            day = now.getDay(),
-            m = now.getHours() * 60 + now.getMinutes();
+        const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Belgrade',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
+        const day = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(parts.weekday), m = Number(parts.hour)*60+Number(parts.minute);
         document.querySelectorAll('.hours tr[data-days]').forEach(tr =>
             tr.classList.toggle('is-today', tr.dataset.days.split(',').includes(String(day))));
         if (!status) return;
@@ -16,7 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
         status.classList.toggle('is-open', isOpen);
         status.classList.toggle('is-closed', !isOpen);
         status.querySelector('.status-text').textContent =
-            isOpen ? 'Otvoreno – Pozovite odmah' : 'Van radnog vremena – Pošaljite upit';
+            document.documentElement.lang === 'en' ? (isOpen ? 'Open – Call us now' : 'Outside opening hours – Send an enquiry') : (isOpen ? 'Otvoreno – Pozovite odmah' : 'Van radnog vremena – Pošaljite upit');
     };
     update();
     setInterval(update, 30000);

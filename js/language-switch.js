@@ -1,6 +1,17 @@
 (() => {
     const DATA = {
         "tr": {
+            "DTC zapisa": "DTC records",
+            "Motor i pogonski sklop": "Engine and powertrain",
+            "Karoserija i elektronika": "Body and electronics",
+            "Šasija i vozna dinamika": "Chassis and vehicle dynamics",
+            "Komunikacija između modula": "Module communication",
+            "Opisi DTC kodova i dijagnostičke smernice dostupni su na engleskom jeziku.": "DTC descriptions and diagnostic guidance are available in English.",
+            "DTC kodovi": "DTC codes",
+            "Unesite kod sa dijagnostičkog uređaja i proverite njegovo značenje u DTC bazi.": "Enter a fault code from your diagnostic tool and look up its meaning.",
+            "Proverite kod greške": "Look up a fault code",
+            "Unesite kod sa dijagnostičkog uređaja i marku vozila u našeg asistenta. Saznajte značenje koda i naredne korake.": "Enter your diagnostic fault code and vehicle make in our assistant. Find out what the code means and what to do next.",
+            "Pretraži DTC kod ↗": "Look up DTC code ↗",
             "EGR / DPF / AdBlue": "EGR / DPF / AdBlue",
             "Dijagnostika sistema izduvnih gasova i provera uzroka grešaka na dizel vozilima.": "Exhaust system diagnostics and fault identification for diesel vehicles.",
             "Sistemi izduvnih gasova": "Exhaust emission systems",

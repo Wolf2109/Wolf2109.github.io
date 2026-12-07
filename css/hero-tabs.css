@@ -1,0 +1,70 @@
+
+.adl-hero-tabs .adl-tablist{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin:0 0 22px;background:#111214;border:1px solid #34363a;border-radius:7px}
+.adl-hero-tabs [role=tab]{min-width:0;padding:12px 8px;border:0;border-bottom:2px solid transparent;border-radius:4px;background:transparent;color:#bfc0c3;font:inherit;font-weight:700;cursor:pointer;text-transform:uppercase;letter-spacing:.045em;font-size:.85rem}
+.adl-hero-tabs [role=tab][aria-selected=true]{background:#292b2e;border-bottom-color:var(--lamp,#e3212b);color:#fff}
+.adl-hero-tabs [role=tab]:focus-visible{outline:2px solid var(--lamp,#e3212b);outline-offset:-3px}
+.adl-hero-tabs [hidden]{display:none!important}
+.adl-hero-tabs .adl-dtc-panel{margin:0;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:26px;padding:24px 0;min-height:310px;border:0;background:none;box-shadow:none;border-radius:0;animation:none}
+.adl-hero-tabs .adl-dtc-panel:hover{box-shadow:none}
+.adl-hero-tabs .adl-dtc-panel .btn{align-self:flex-start;width:auto}
+@media(max-width:650px){.adl-hero-tabs .adl-tablist{margin-bottom:16px}.adl-hero-tabs .adl-dtc-panel{min-height:220px;padding:12px 0}.adl-hero-tabs .adl-dtc-panel .btn{width:100%}}
+@media(prefers-reduced-motion:no-preference){.adl-hero-tabs [role=tabpanel]:not([hidden]){animation:adl-tab-in .22s ease-out}.adl-hero-tabs [role=tab]{transition:background .18s,color .18s,border-color .18s}.adl-hero-tabs [role=tab]:hover{color:#fff;background:#242629}@keyframes adl-tab-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}}
+/* V13: instrument-panel tabs, flush with the existing price card. */
+.adl-hero-tabs{min-width:0}
+.adl-hero-tabs .adl-tablist{gap:0;padding:0;margin:0 0 22px;background:#141517;border:0;border-bottom:1px solid #3b3d41;border-radius:0}
+.adl-hero-tabs [role=tab]{position:relative;border-radius:0;padding:12px 8px;border-bottom:3px solid transparent;font:italic 700 1rem/1.1 var(--f-display, sans-serif);letter-spacing:.04em}
+.adl-hero-tabs [role=tab]+[role=tab]{border-left:1px solid #34363a}
+.adl-hero-tabs [role=tab][aria-selected=true]{background:linear-gradient(110deg,#292b2e,#202225);border-bottom-color:#e3212b;color:#fff}
+
+/* Keep the tab card stable while the modal is open. */
+.adl-hero-tabs .adl-tab-panels{position:relative;min-width:0}
+.adl-hero-tabs .adl-tab-panels>#adl-panel-prices[hidden]{display:block!important;visibility:hidden;pointer-events:none}
+.adl-hero-tabs .adl-tab-panels>#adl-panel-dtc:not([hidden]){position:absolute;inset:0;display:flex;align-items:center;overflow:auto}
+.adl-hero-tabs #adl-panel-dtc .adl-dtc-panel{width:100%;min-height:0;padding:16px 0}
+
+/* V16: same instrument-cluster styling in both hero tabs. */
+.adl-hero-tabs .adl-tablist{background:#121315;border:1px solid #34363a;gap:0;margin-bottom:20px}
+.adl-hero-tabs [role=tab]{padding:13px 8px;font-size:1.13rem;letter-spacing:.045em;position:relative}
+.adl-hero-tabs [role=tab][aria-selected=true]{background:linear-gradient(135deg,#302528,#232528 65%);border-bottom-color:#e3212b}
+.adl-hero-tabs .adl-tab-panels>#adl-panel-dtc:not([hidden]){align-items:stretch}
+.adl-hero-tabs #adl-panel-dtc .adl-dtc-panel{padding:0;gap:0;justify-content:flex-start;min-width:0;box-shadow:none}
+.adl-hero-tabs #adl-panel-dtc .cluster-top{width:100%}
+.adl-hero-tabs #adl-panel-dtc .cluster-top h2{margin:0;font-size:clamp(1.55rem,2.4vw,2.2rem);line-height:1}
+.adl-hero-tabs #adl-panel-dtc .cluster-hint{margin:8px 0 14px;font-size:.8rem}
+.adl-dtc-readout{display:flex;flex-direction:column;justify-content:center;gap:9px;flex:1;min-width:0;margin-bottom:14px}
+.adl-dtc-stat{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:12px 14px;border-left:3px solid var(--lamp,#e3212b);background:linear-gradient(110deg,#242629,#171819);border-bottom:1px solid #34363a}
+.adl-dtc-stat strong{display:block;color:#fff;font:italic 800 clamp(2rem,4vw,3rem)/1 var(--f-display,sans-serif);letter-spacing:.035em;font-variant-numeric:tabular-nums;margin-top:3px}
+.adl-dtc-readout-label{display:block;color:#a5a6a9;font:600 .65rem/1.4 monospace;letter-spacing:.08em}
+.adl-dtc-stat-caption{color:var(--lamp,#e3212b);font-size:.77rem;font-weight:700;text-transform:uppercase;white-space:nowrap;padding-bottom:3px}
+.adl-dtc-families{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.adl-dtc-families li{display:flex;align-items:center;gap:10px;padding:9px 10px;background:#161719;border:1px solid #303238;min-width:0}
+.adl-dtc-families b{color:#ff5057;font:italic 800 1.45rem/1 var(--f-display,sans-serif);min-width:18px;text-align:center}
+.adl-dtc-families span{font-size:.75rem;color:var(--ink-2,#bfc0c3);line-height:1.3;overflow-wrap:anywhere}
+@media(max-width:480px){.adl-dtc-families li{gap:6px;padding:7px}.adl-dtc-families span{font-size:.69rem}.adl-dtc-stat{padding:9px 10px}}
+.adl-hero-tabs #adl-panel-dtc .adl-dtc-info{font-size:.76rem;color:#a5a6a9;line-height:1.5}
+.adl-hero-tabs #adl-panel-dtc .readout-foot{margin-top:auto;padding-top:14px;width:100%}
+.adl-hero-tabs #adl-panel-dtc .readout-foot .btn{max-width:100%}
+@media(max-width:480px){.adl-hero-tabs [role=tab]{font-size:1rem}.adl-dtc-readout-label{font-size:.57rem}.adl-hero-tabs #adl-panel-dtc .cluster-top{gap:6px}.adl-hero-tabs #adl-panel-dtc .cluster-code{padding:4px}}
+
+/* V18: unified diagnostic readout, matching the graphite/red hero cluster. */
+.adl-hero-tabs .adl-tablist{background:#131416;border-color:#37393d;margin-bottom:18px}
+.adl-hero-tabs [role=tab][aria-selected=true]{background:linear-gradient(180deg,#2b2d30,#222427);box-shadow:inset 0 -2px 0 #e3212b}
+.adl-hero-tabs #adl-panel-dtc .cluster-code{color:#a5a6a9;border:1px solid #3b3d41;padding:3px 6px;background:#161719}
+.adl-hero-tabs #adl-panel-dtc .adl-dtc-readout{flex:0 0 auto;gap:0;margin:6px 0 12px;border:1px solid #35373b;background:#141517;box-shadow:0 6px 14px #0002;overflow:hidden}
+.adl-hero-tabs .adl-dtc-stat{position:relative;isolation:isolate;align-items:center;padding:15px 16px 14px;background:linear-gradient(105deg,#292b2e,#1c1e20 78%);border-left:3px solid #e3212b;border-bottom:1px solid #393b40}
+.adl-hero-tabs .adl-dtc-stat::after{content:"";position:absolute;inset:0 0 0 57%;z-index:-1;pointer-events:none;background:repeating-linear-gradient(125deg,transparent 0 10px,#ffffff04 10px 11px)}
+.adl-hero-tabs .adl-dtc-stat strong{font-size:clamp(2.3rem,4vw,3.2rem);letter-spacing:.015em;margin-top:4px}
+.adl-hero-tabs .adl-dtc-readout-label{color:#b7b9bd;letter-spacing:.12em}
+.adl-hero-tabs .adl-dtc-stat-caption{font-family:var(--f-display,sans-serif);font-size:.95rem;font-style:italic;letter-spacing:.07em;color:#ff555d;border:1px solid #e3212b45;background:#e3212b0c;padding:5px 9px}
+.adl-hero-tabs .adl-dtc-families{gap:1px;background:#303238}
+.adl-hero-tabs .adl-dtc-families li{border:0;background:#191b1d;padding:10px 11px;gap:10px;min-height:55px}
+.adl-hero-tabs .adl-dtc-families b{display:grid;place-items:center;flex:0 0 32px;height:32px;background:#252124;border:1px solid #e3212b38;color:#ff555d;font-size:1.55rem}
+.adl-hero-tabs .adl-dtc-families span{color:#d0d1d4;font-size:.76rem;line-height:1.35}
+.adl-hero-tabs #adl-panel-dtc .adl-dtc-info{display:flex;align-items:flex-start;gap:7px;margin:0 0 8px;color:#aeb0b4}
+.adl-dtc-info-icon{width:15px;height:15px;flex:0 0 15px;margin-top:2px;color:#92959a}
+.adl-hero-tabs #adl-panel-dtc .readout-foot{padding-top:12px}
+@media(hover:hover){.adl-hero-tabs .adl-dtc-families li{transition:background .18s ease}.adl-hero-tabs .adl-dtc-families li:hover{background:#222427}}
+@media(max-width:480px){.adl-hero-tabs .adl-dtc-stat{padding:11px 10px}.adl-hero-tabs .adl-dtc-stat-caption{font-size:.78rem;padding:4px 6px}.adl-hero-tabs .adl-dtc-families li{padding:7px;gap:6px;min-height:48px}.adl-hero-tabs .adl-dtc-families b{flex-basis:26px;height:27px;font-size:1.25rem}.adl-hero-tabs .adl-dtc-families span{font-size:.69rem}}
+@media(prefers-reduced-motion:reduce){.adl-hero-tabs .adl-dtc-families li{transition:none}}
+
+.adl-hero-tabs .adl-dtc-panel .btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2}
