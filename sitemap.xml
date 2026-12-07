@@ -1,38 +1,31 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://autodijagnostikalazarevic.rs/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://autodijagnostikalazarevic.rs/usluge.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://autodijagnostikalazarevic.rs/cenovnik.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://autodijagnostikalazarevic.rs/tuning.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://autodijagnostikalazarevic.rs/galerija.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://autodijagnostikalazarevic.rs/o-nama.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.7</priority>
+    <loc>https://autodijagnostikalazarevic.rs/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://autodijagnostikalazarevic.rs/kontakt.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://autodijagnostikalazarevic.rs/o-nama.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://autodijagnostikalazarevic.rs/tuning.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://autodijagnostikalazarevic.rs/usluge.html</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>
