@@ -63,13 +63,13 @@
 
         diagnostics: "Kompjuterska dijagnostika obuhvata očitavanje i brisanje grešaka, analizu parametara u realnom vremenu i proveru elektronskih sistema vozila. Početna cena dijagnostike je od 2.000 RSD.",
 
-        dpf: "Usluga vezana za DPF obuhvata softversku obradu i proveru povezanih grešaka u zavisnosti od vozila i konkretnog problema. Početna cena usluge je od 6.000 RSD. Preporučujemo da prvo utvrdimo uzrok problema i proverimo stanje sistema.",
+        dpf: "Usluga vezana za DPF obuhvata softversku obradu i proveru povezanih grešaka u zavisnosti od vozila i konkretnog problema. Početna cena usluge je od 8.000 RSD. Preporučujemo da prvo utvrdimo uzrok problema i proverimo stanje sistema.",
 
-        egr: "Usluge vezane za EGR obuhvataju dijagnostiku sistema, proveru grešaka i dostupne softverske intervencije u skladu sa vozilom i važećim propisima. Početna cena navedene softverske usluge je od 5.000 RSD.",
+        egr: "Usluge vezane za EGR obuhvataju dijagnostiku sistema, proveru grešaka i dostupne softverske intervencije u skladu sa vozilom i važećim propisima. Početna cena navedene softverske usluge je od 7.000 RSD.",
 
-        adblue: "AdBlue/SCR dijagnostika obuhvata proveru grešaka i parametara sistema, kao i procenu potrebne softverske intervencije. Početna cena navedene softverske usluge je od 8.000 RSD.",
+        adblue: "AdBlue/SCR dijagnostika obuhvata proveru grešaka i parametara sistema, kao i procenu potrebne softverske intervencije. Početna cena navedene softverske usluge je od 18.000 RSD.",
 
-        stage1: "Stage 1 je softverska optimizacija ECU mape prilagođena konkretnom motoru i vozilu. Cilj je optimizacija performansi uz uvažavanje tehničkog stanja vozila i ograničenja komponenti. Početna cena je od 10.000 RSD.",
+        stage1: "Stage 1 je softverska optimizacija ECU mape prilagođena konkretnom motoru i vozilu. Cilj je optimizacija performansi uz uvažavanje tehničkog stanja vozila i ograničenja komponenti. Početna cena je od 12.000 RSD.",
 
         sensors: "Radimo dijagnostiku, zamenu, adaptaciju i kodiranje podržanih senzora, uključujući Lambda, MAF, NOx, ABS i senzore pritiska. Početna cena usluge je od 4.000 RSD, u zavisnosti od senzora i vozila.",
 
@@ -79,7 +79,7 @@
 
         dtc_code: "Ako imate konkretan DTC kod greške, pošaljite njegovu oznaku i opis koji prikazuje dijagnostički uređaj. Možemo da vam pomognemo da razumete šta kod označava i koje provere mogu biti potrebne. Početna cena dijagnostike je od 2.000 RSD.",
 
-        price: "Početne cene najtraženijih usluga:\n\n• Kompjuterska dijagnostika: od 2.000 RSD\n• Usluge vezane za EGR: od 5.000 RSD\n• Usluge vezane za DPF: od 6.000 RSD\n• AdBlue/SCR usluge: od 8.000 RSD\n• Stage 1 optimizacija: od 10.000 RSD\n• Dijagnostika i kodiranje senzora: od 4.000 RSD\n• ECU/TCU usluge: od 5.000 RSD\n\nKonačna cena zavisi od vozila, tipa računara i obima posla. Za precizniju procenu pošaljite marku, model, godište i motor.",
+        price: "Početne cene najtraženijih usluga:\n\n• Kompjuterska dijagnostika: od 2.000 RSD\n• Usluge vezane za EGR: od 7.000 RSD\n• Usluge vezane za DPF: od 8.000 RSD\n• AdBlue/SCR usluge: od 18.000 RSD\n• Stage 1 optimizacija: od 12.000 RSD\n• Dijagnostika i kodiranje senzora: od 4.000 RSD\n• ECU/TCU usluge: od 5.000 RSD\n\nKonačna cena zavisi od vozila, tipa računara i obima posla. Za precizniju procenu pošaljite marku, model, godište i motor.",
 
         mobile: "Dolazak na adresu i mobilna dijagnostika u Lazarevcu i okolini mogući su po prethodnom dogovoru. Pozovite nas da proverimo dostupnost i cenu dolaska.",
 
@@ -112,9 +112,9 @@
 
         dpf_regeneration: "Za procenu problema sa DPF regeneracijom potrebno je proveriti greške, diferencijalni pritisak, temperature, procenjenu količinu čađi i druge dostupne parametre. Ne preporučujemo pokretanje regeneracije bez provere uzroka i uslova koje propisuje proizvođač. Početna cena dijagnostike je od 2.000 RSD.",
 
-        egr_symptoms: "Problemi sa EGR sistemom mogu se ispoljiti kroz neravnomeran rad, slabiju vuču, dimljenje ili grešku motora, ali isti simptomi mogu imati i druge uzroke. Pre odluke o popravci potrebno je očitati greške i proveriti rad sistema. Usluge vezane za EGR počinju od 5.000 RSD, u zavisnosti od vozila i obima posla.",
+        egr_symptoms: "Problemi sa EGR sistemom mogu se ispoljiti kroz neravnomeran rad, slabiju vuču, dimljenje ili grešku motora, ali isti simptomi mogu imati i druge uzroke. Pre odluke o popravci potrebno je očitati greške i proveriti rad sistema. Usluge vezane za EGR počinju od 7.000 RSD, u zavisnosti od vozila i obima posla.",
 
-        adblue_symptoms: "Upozorenja AdBlue/SCR sistema mogu biti povezana sa kvalitetom ili nivoom tečnosti, pumpom, grejačem, NOx senzorom, doziranjem ili drugim komponentama. Potrebno je očitati konkretne kodove i proveriti parametre sistema. Početna cena navedene softverske usluge je od 8.000 RSD; konačna procena zavisi od vozila i nalaza.",
+        adblue_symptoms: "Upozorenja AdBlue/SCR sistema mogu biti povezana sa kvalitetom ili nivoom tečnosti, pumpom, grejačem, NOx senzorom, doziranjem ili drugim komponentama. Potrebno je očitati konkretne kodove i proveriti parametre sistema. Početna cena navedene softverske usluge je od 18.000 RSD; konačna procena zavisi od vozila i nalaza.",
 
         nox_sensor: "NOx senzor je deo sistema za kontrolu emisije i može izazvati upozorenja SCR/AdBlue sistema ako prijavljuje neispravne vrednosti. Pre zamene preporučujemo proveru kodova, instalacije i dostupnih parametara. Rad na podržanim senzorima počinje od 4.000 RSD, zavisno od vozila i potrebnog posla.",
 
@@ -207,13 +207,13 @@
 
         diagnostics: "Computer diagnostics includes reading and clearing fault codes, analysing live data, and checking vehicle electronic systems. Starting price: 2,000 RSD.",
 
-        dpf: "DPF-related services may include software work and checking related fault codes, depending on the vehicle and the problem. Starting price for the listed software service: 6,000 RSD. We recommend checking the cause of the fault and the system condition first.",
+        dpf: "DPF-related services may include software work and checking related fault codes, depending on the vehicle and the problem. Starting price for the listed software service: 8,000 RSD. We recommend checking the cause of the fault and the system condition first.",
 
-        egr: "EGR-related services include system diagnostics, fault checking, and available software work depending on the vehicle and applicable regulations. Starting price for the listed software service: 5,000 RSD.",
+        egr: "EGR-related services include system diagnostics, fault checking, and available software work depending on the vehicle and applicable regulations. Starting price for the listed software service: 7,000 RSD.",
 
-        adblue: "AdBlue/SCR diagnostics includes checking fault codes and system parameters and assessing the required software work. Starting price for the listed software service: 8,000 RSD.",
+        adblue: "AdBlue/SCR diagnostics includes checking fault codes and system parameters and assessing the required software work. Starting price for the listed software service: 18,000 RSD.",
 
-        stage1: "Stage 1 is ECU software optimisation tailored to the specific engine and vehicle. The goal is to optimise performance while considering the vehicle's technical condition and component limits. Starting price: 10,000 RSD.",
+        stage1: "Stage 1 is ECU software optimisation tailored to the specific engine and vehicle. The goal is to optimise performance while considering the vehicle's technical condition and component limits. Starting price: 12,000 RSD.",
 
         sensors: "We provide diagnostics, replacement, adaptation, and coding for supported sensors, including Lambda, MAF, NOx, ABS, and pressure sensors. Starting price: 4,000 RSD, depending on the vehicle and sensor.",
 
@@ -223,7 +223,7 @@
 
         dtc_code: "If you have a specific DTC fault code, send the code and the description shown by your diagnostic tool. We can help explain what it means and what checks may be needed. Starting price for diagnostics: 2,000 RSD.",
 
-        price: "Starting prices for popular services:\n\n• Computer diagnostics: from 2,000 RSD\n• EGR-related services: from 5,000 RSD\n• DPF-related services: from 6,000 RSD\n• AdBlue/SCR services: from 8,000 RSD\n• Stage 1 optimisation: from 10,000 RSD\n• Sensor diagnostics and coding: from 4,000 RSD\n• ECU/TCU services: from 5,000 RSD\n\nThe final price depends on the vehicle and the work required. Send the make, model, year, and engine for a more accurate estimate.",
+        price: "Starting prices for popular services:\n\n• Computer diagnostics: from 2,000 RSD\n• EGR-related services: from 7,000 RSD\n• DPF-related services: from 8,000 RSD\n• AdBlue/SCR services: from 18,000 RSD\n• Stage 1 optimisation: from 12,000 RSD\n• Sensor diagnostics and coding: from 4,000 RSD\n• ECU/TCU services: from 5,000 RSD\n\nThe final price depends on the vehicle and the work required. Send the make, model, year, and engine for a more accurate estimate.",
 
         mobile: "Mobile diagnostics in Lazarevac and surrounding areas may be available by appointment. Call us to check availability and travel costs.",
 
@@ -256,9 +256,9 @@
 
         dpf_regeneration: "To assess DPF regeneration issues, relevant checks may include fault codes, differential pressure, temperatures, estimated soot load, and other available data. Regeneration should not be started without checking the cause and the manufacturer's required conditions. Diagnostics starts at 2,000 RSD.",
 
-        egr_symptoms: "EGR issues may cause rough running, reduced power, smoke, or an engine warning, but these symptoms can have other causes too. We recommend checking the codes and system operation before deciding on a repair. EGR-related services start at 5,000 RSD, depending on the vehicle and work required.",
+        egr_symptoms: "EGR issues may cause rough running, reduced power, smoke, or an engine warning, but these symptoms can have other causes too. We recommend checking the codes and system operation before deciding on a repair. EGR-related services start at 7,000 RSD, depending on the vehicle and work required.",
 
-        adblue_symptoms: "AdBlue/SCR warnings may be related to fluid quality or level, the pump, heater, NOx sensor, dosing system, or other components. The specific codes and system data should be checked. The listed software service starts at 8,000 RSD; the final assessment depends on the vehicle and findings.",
+        adblue_symptoms: "AdBlue/SCR warnings may be related to fluid quality or level, the pump, heater, NOx sensor, dosing system, or other components. The specific codes and system data should be checked. The listed software service starts at 18,000 RSD; the final assessment depends on the vehicle and findings.",
 
         nox_sensor: "The NOx sensor is part of the emissions-control system and can trigger SCR/AdBlue warnings if it reports incorrect values. Before replacement, the fault codes, wiring, and available data should be checked. Supported sensor services start at 4,000 RSD, depending on the vehicle and work required.",
 
@@ -1282,10 +1282,10 @@
     getSpecificPriceAnswer(intent) {
       const prices = {
         diagnostics: 2000,
-        dpf: 6000,
-        egr: 5000,
-        adblue: 8000,
-        stage1: 10000,
+        dpf: 8000,
+        egr: 7000,
+        adblue: 18000,
+        stage1: 12000,
         sensors: 4000,
         ecu: 5000,
         symptoms: 2000

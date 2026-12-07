@@ -214,8 +214,6 @@
             "Poslednji radovi": "Latest work",
             "Poslednjih 10 intervencija": "Latest 10 jobs",
             "od 2.000 RSD": "from 2,000 RSD",
-            "od 6.000 RSD": "from 6,000 RSD",
-            "od 10.000 RSD": "from 10,000 RSD",
             "od 4.000 RSD": "from 4,000 RSD",
             "od 5.000 RSD": "from 5,000 RSD",
             "064 933 7958": "064 933 7958",
@@ -330,7 +328,6 @@
             "Osnovna dijagnostika od 2.000 RSD": "Basic diagnostics from 2,000 RSD",
             "Filter čestica se puni čađi i ne uspeva da se regeneriše. Vozilo može preći u režim smanjene snage.": "The particulate filter is filling with soot and cannot regenerate. The vehicle may drop into reduced-power mode.",
             "Proverimo stanje i parametre filtera. Ako vi odlučite, nudimo softversko gašenje DPF sistema bez grešaka.": "We check the filter's condition and parameters. If you decide so, we offer software deactivation of the DPF system without fault codes.",
-            "DPF / EGR / AdBlue OFF od 6.000 RSD": "DPF / EGR / AdBlue OFF from 6,000 RSD",
             "Sistem za AdBlue prijavljuje grešku, na primer zbog senzora. Neka vozila nakon upozorenja odbijaju da upale motor.": "The AdBlue system is reporting a fault, for example because of a sensor. Some vehicles refuse to start after the warning.",
             "Dijagnostika sistema, zamena i kodiranje senzora, ili softversko gašenje sistema.": "System diagnostics, sensor replacement and coding, or software deactivation of the system.",
             "Elektronika upravljanja snagom motora je u režimu zaštite i vozilo gubi snagu. Najčešće je u pitanju senzor ili aktuator.": "The engine power control electronics are in protection mode and the vehicle loses power. It is most often a sensor or actuator.",
@@ -586,7 +583,12 @@
             "Fiat Panda 1.3 mJet 4x4": "Fiat Panda 1.3 mJet 4x4",
             "Lazarevac": "Lazarevac",
             "[ ADL / 01 ]": "[ ADL / 01 ]",
-            "Ford C-Max 2.0 HDi": "Ford C-Max 2.0 HDi"
+            "Ford C-Max 2.0 HDi": "Ford C-Max 2.0 HDi",
+            "od 8.000 RSD": "from 8,000 RSD",
+            "od 7.000 RSD": "from 7,000 RSD",
+            "od 18.000 RSD": "from 18,000 RSD",
+            "od 12.000 RSD": "from 12,000 RSD",
+            "DPF / EGR / AdBlue OFF od 8.000 RSD": "DPF / EGR / AdBlue OFF from 8,000 RSD"
         },
         "attrs": {
             "placeholder": {

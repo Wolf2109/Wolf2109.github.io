@@ -1,0 +1,11 @@
+{
+  "diagnostics": 2000,
+  "dpf": 8000,
+  "egr": 7000,
+  "adblue": 18000,
+  "stage1": 12000,
+  "sensors": 4000,
+  "ecu": 5000,
+  "mobile": null,
+  "emissionsQuote": null
+}
