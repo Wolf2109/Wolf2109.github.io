@@ -114,7 +114,7 @@
 
         egr_symptoms: "Problemi sa EGR sistemom mogu se ispoljiti kroz neravnomeran rad, slabiju vuču, dimljenje ili grešku motora, ali isti simptomi mogu imati i druge uzroke. Pre odluke o popravci potrebno je očitati greške i proveriti rad sistema. Usluge vezane za EGR počinju od 7.000 RSD, u zavisnosti od vozila i obima posla.",
 
-        adblue_symptoms: "Upozorenja AdBlue/SCR sistema mogu biti povezana sa kvalitetom ili nivoom tečnosti, pumpom, grejačem, NOx senzorom, doziranjem ili drugim komponentama. Potrebno je očitati konkretne kodove i proveriti parametre sistema. Početna cena navedene softverske usluge je od 118.000 RSD; konačna procena zavisi od vozila i nalaza.",
+        adblue_symptoms: "Upozorenja AdBlue/SCR sistema mogu biti povezana sa kvalitetom ili nivoom tečnosti, pumpom, grejačem, NOx senzorom, doziranjem ili drugim komponentama. Potrebno je očitati konkretne kodove i proveriti parametre sistema. Početna cena navedene softverske usluge je od 18.000 RSD; konačna procena zavisi od vozila i nalaza.",
 
         nox_sensor: "NOx senzor je deo sistema za kontrolu emisije i može izazvati upozorenja SCR/AdBlue sistema ako prijavljuje neispravne vrednosti. Pre zamene preporučujemo proveru kodova, instalacije i dostupnih parametara. Rad na podržanim senzorima počinje od 4.000 RSD, zavisno od vozila i potrebnog posla.",
 
@@ -258,7 +258,7 @@
 
         egr_symptoms: "EGR issues may cause rough running, reduced power, smoke, or an engine warning, but these symptoms can have other causes too. We recommend checking the codes and system operation before deciding on a repair. EGR-related services start at 7,000 RSD, depending on the vehicle and work required.",
 
-        adblue_symptoms: "AdBlue/SCR warnings may be related to fluid quality or level, the pump, heater, NOx sensor, dosing system, or other components. The specific codes and system data should be checked. The listed software service starts at 118,000 RSD; the final assessment depends on the vehicle and findings.",
+        adblue_symptoms: "AdBlue/SCR warnings may be related to fluid quality or level, the pump, heater, NOx sensor, dosing system, or other components. The specific codes and system data should be checked. The listed software service starts at 18,000 RSD; the final assessment depends on the vehicle and findings.",
 
         nox_sensor: "The NOx sensor is part of the emissions-control system and can trigger SCR/AdBlue warnings if it reports incorrect values. Before replacement, the fault codes, wiring, and available data should be checked. Supported sensor services start at 4,000 RSD, depending on the vehicle and work required.",
 
