@@ -211,7 +211,7 @@
 
         egr: "EGR-related services include system diagnostics, fault checking, and available software work depending on the vehicle and applicable regulations. Starting price for the listed software service: 7,000 RSD.",
 
-        adblue: "AdBlue/SCR diagnostics includes checking fault codes and system parameters and assessing the required software work. Starting price for the listed software service: 118,000 RSD.",
+        adblue: "AdBlue/SCR diagnostics includes checking fault codes and system parameters and assessing the required software work. Starting price for the listed software service: 18,000 RSD.",
 
         stage1: "Stage 1 is ECU software optimisation tailored to the specific engine and vehicle. The goal is to optimise performance while considering the vehicle's technical condition and component limits. Starting price: 12,000 RSD.",
 
