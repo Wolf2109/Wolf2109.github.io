@@ -67,7 +67,7 @@
 
         egr: "Usluge vezane za EGR obuhvataju dijagnostiku sistema, proveru grešaka i dostupne softverske intervencije u skladu sa vozilom i važećim propisima. Početna cena navedene softverske usluge je od 7.000 RSD.",
 
-        adblue: "AdBlue/SCR dijagnostika obuhvata proveru grešaka i parametara sistema, kao i procenu potrebne softverske intervencije. Početna cena navedene softverske usluge je od 118.000 RSD.",
+        adblue: "AdBlue/SCR dijagnostika obuhvata proveru grešaka i parametara sistema, kao i procenu potrebne softverske intervencije. Početna cena navedene softverske usluge je od 18.000 RSD.",
 
         stage1: "Stage 1 je softverska optimizacija ECU mape prilagođena konkretnom motoru i vozilu. Cilj je optimizacija performansi uz uvažavanje tehničkog stanja vozila i ograničenja komponenti. Početna cena je od 12.000 RSD.",
 
