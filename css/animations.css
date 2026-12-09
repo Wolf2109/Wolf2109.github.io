@@ -31,3 +31,37 @@
     .chip:hover,.foot-links a:hover {translate:2px 0}
   }
 }
+
+/* ADL — Engine Start: original logo, independently illuminated headlights. */
+.brand > .adl-engine-logo, .foot-brand > .adl-engine-logo {
+  position:relative; display:inline-block; flex:none; line-height:0;
+  font-size:0; isolation:isolate; vertical-align:middle;
+}
+.adl-engine-logo > img {display:block; height:auto;}
+.adl-engine-logo::before {
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:#fff4c2;
+  -webkit-mask:var(--adl-logo-mask) center / 100% 100% no-repeat;
+  mask:var(--adl-logo-mask) center / 100% 100% no-repeat;
+  clip-path:polygon(6% 65%,28% 65%,28% 85%,6% 85%,6% 65%,72% 65%,94% 65%,94% 85%,72% 85%,72% 65%);
+  opacity:0; transition:opacity .25s ease;
+}
+.adl-engine-logo::after {
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(ellipse at 17% 75%,#ffd45a99 0%,#ffba0833 12%,transparent 27%),radial-gradient(ellipse at 83% 75%,#ffd45a99 0%,#ffba0833 12%,transparent 27%);
+  filter:blur(3px); opacity:0; transition:opacity .25s ease;
+}
+@keyframes adl-engine-start {
+  0%,100% {transform:translateX(0) rotate(0);}
+  18% {transform:translateX(-1px) rotate(-.65deg);}
+  36% {transform:translateX(1px) rotate(.65deg);}
+  55% {transform:translateX(-.5px) rotate(-.3deg);}
+  75% {transform:translateX(.3px);}
+}
+@media (prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine) {
+  :is(.brand,.foot-brand):is(:hover,:focus-visible) > .adl-engine-logo {
+    animation:adl-engine-start .46s ease-out 1;
+  }
+  :is(.brand,.foot-brand):is(:hover,:focus-visible) > .adl-engine-logo::before {opacity:1;}
+  :is(.brand,.foot-brand):is(:hover,:focus-visible) > .adl-engine-logo::after {opacity:.8;}
+}

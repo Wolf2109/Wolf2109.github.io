@@ -575,3 +575,6 @@ html,body{background:#111214!important}body{font-size:15px;line-height:1.65;over
     padding-left: 8px;
   }
 }
+
+/* Splash: only the dedicated red progress bar. */
+#splash-screen::after { content:none; display:none; }

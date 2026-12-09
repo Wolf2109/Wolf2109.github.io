@@ -1,104 +1,102 @@
+/* ADL — splash: original loading bar restored, with smooth continuous fill. */
 #splash-screen {
+  --splash-logo-size: 250px;
   position: fixed;
   inset: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  /* Pozadina usklađena sa tamnim tonovima sajta */
-  background: 
-    radial-gradient(circle at 50% 50%, rgba(229, 36, 33, 0.08) 0%, transparent 60%),
-    radial-gradient(circle at 50% 50%, rgba(255, 229, 0, 0.12) 0%, transparent 35%),
-    #050505;
+  background: radial-gradient(circle at 50% 50%, rgba(106, 4, 15, .12), transparent 60%), #05070d;
   z-index: 9999;
   opacity: 1;
   overflow: hidden;
-  transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.6s;
+  transition: opacity .45s ease, visibility .45s;
 }
-
-
-/* Spoljni ukrasni prsten */
-#splash-screen::before {
-  content: "";
-  position: absolute;
-  width: 380px;
-  height: 380px;
-  border-radius: 50%;
-  
-  /* 1. Pravi kružni preliv od 360 stepeni (od providne do jarko žute) */
-  background: conic-gradient(
-    from 0deg, 
-    rgba(255, 229, 0, 0) 0%, 
-    rgba(255, 229, 0, 0.1) 40%, 
-    rgba(255, 229, 0, 0.8) 100%
-  );
-  
-  /* 2. Maska "buši" providnu rupu u centru i ostavlja samo tanku ivicu od 2px */
-  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), black calc(100% - 1px));
-  mask: radial-gradient(farthest-side, transparent calc(100% - 2px), black calc(100% - 1px));
-  
-  /* 3. Filter zamenjuje box-shadow (maska bi inače odsekla običan box-shadow) */
-  filter: drop-shadow(0 0 10px rgba(255, 229, 0, 0.3));
-  
-  /* 4. Brža animacija za lepši vizuelni efekat (umesto 8s stavljeno 2s) */
-  animation: splashSpin 2s linear infinite;
-}
-
-/* Logo sa fluidnom animacijom i sjajnim efektom */
-#splash-screen img {
+#splash-screen::before { content: none; display: none; }
+.splash-logo {
   position: relative;
   z-index: 1;
-  width: 250px;
-  height: 250px;
+  width: var(--splash-logo-size);
+  height: var(--splash-logo-size);
+  flex: none;
+}
+#splash-screen .splash-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
-  animation: splashLogoSmooth 2s cubic-bezier(0.16, 1, 0.3, 1) infinite alternate;
-  filter: drop-shadow(0 0 25px rgba(255, 229, 0, 0.25));
+  filter: none;
+  animation: splashAppear .55s cubic-bezier(.22, 1, .36, 1) both;
+  transform: none;
 }
-
-/* Animacije */
-@keyframes splashLogoSmooth {
-  0% {
-    opacity: 0.8;
-    transform: scale(0.96) translateY(0px);
-    filter: drop-shadow(0 0 20px rgba(255, 229, 0, 0.20));
-  }
-  100% {
-    opacity: 1;
-    transform: scale(1.02) translateY(-6px);
-    filter: drop-shadow(0 0 35px rgba(255, 229, 0, 0.45));
-  }
+.splash-headlights {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  pointer-events: none;
+  background: url('../slike/splash-headlights.png') center/contain no-repeat;
+  filter: drop-shadow(0 0 3px #fff4bf) drop-shadow(0 0 8px #ffba08);
+  opacity: 0;
 }
-
-@keyframes splashSpin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+.adl-splash-ignite .splash-headlights {
+  animation: splashHeadlights .8s .1s ease-in-out both;
 }
-
-@keyframes splashProgress {
-  0% { transform: translateX(-100%); }
-  50% { transform: translateX(0%); }
-  100% { transform: translateX(100%); }
+.splash-loader {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: calc(50% + var(--splash-logo-size) / 2 + 22px);
+  transform: translateX(-50%);
+  width: min(310px, 77vw);
+  height: 2px;
+  border-radius: 99px;
+  background: #343639;
+  overflow: hidden;
 }
-
-/* Klasično sakrivanje prilikom učitavanja */
+.splash-loader span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: #e3212b;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  box-shadow: 0 0 14px rgba(227, 33, 43, .75);
+}
+.adl-splash-ignite .splash-loader span {
+  animation: splashLoaderFill 1.05s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+@keyframes splashLoaderFill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes splashHeadlights {
+  0%, 100% { opacity: 0; }
+  15%, 55% { opacity: 1; }
+  80% { opacity: .65; }
+}
+@keyframes splashAppear {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
 #splash-screen.hide {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
 }
-
-/* Responzivnost za mobilne uređaje */
 @media (max-width: 620px) {
-  #splash-screen img { 
-    width: 200px; 
-    height: 200px; 
-  }
-  #splash-screen::before { 
-    width: 280px; 
-    height: 280px; 
-  }
-  #splash-screen::after,
-  #splash-screen .splash-loader {
-    width: 120px;
-    bottom: calc(50% - 130px);
-  }
+  #splash-screen { --splash-logo-size: 200px; }
+  .splash-loader { top: calc(50% + 132px); }
+}
+@media (max-height: 440px) {
+  #splash-screen { --splash-logo-size: 150px; }
+  .splash-loader { top: calc(50% + 97px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #splash-screen::before,
+  .splash-headlights,
+  .splash-loader span,
+  #splash-screen .splash-logo img { animation: none !important; }
+  #splash-screen,
+  .splash-loader span { transition: none; }
 }

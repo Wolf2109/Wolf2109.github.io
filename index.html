@@ -27,7 +27,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800;1,900&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
-<link href="css/splash.css" rel="stylesheet">
+<link href="css/splash.css?v=5" rel="stylesheet">
 <link href="css/chatbot.css?v=3" rel="stylesheet">
 <script type="application/ld+json">
       {
@@ -73,7 +73,7 @@
         }
       </style>
 </noscript>
-<link href="css/animations.css" rel="stylesheet">
+<link href="css/animations.css?v=hover2" rel="stylesheet">
 <link href="css/adl-topics.css" rel="stylesheet"><link href="css/adl-popup.css" rel="stylesheet">
 <link rel="stylesheet" href="css/dtc-lookup.css?v=19">
 <link rel="stylesheet" href="css/hero-tabs.css?v=19">
@@ -161,14 +161,18 @@
 </symbol>
 </svg>
 <div aria-hidden="true" id="splash-screen">
-<img alt="Auto Dijagnostika Lazarević" src="slike/Logo_sajt.png">
+<div class="splash-logo">
+<img alt="Auto Dijagnostika Lazarević" src="slike/Logo_sajt.png" width="1024" height="1024">
+<div class="splash-headlights"></div>
+</div>
+<div class="splash-loader"><span></span></div>
 </div>
 <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
 <header class="site-header">
 <div class="wrap">
 <nav aria-label="Glavna navigacija" class="nav">
 <a aria-label="Auto Dijagnostika Lazarević – početna" class="brand" href="./">
-<img alt="" height="262" src="slike/logo-mark.png" width="522">
+<span class="adl-engine-logo" aria-hidden="true" style="--adl-logo-mask:url('slike/logo-mark.png')"><img alt="" height="262" src="slike/logo-mark.png" width="522"></span>
 <span translate="no">Auto dijagnostika <em>Lazarević</em>
 </span>
 </a>
@@ -639,7 +643,7 @@
 <div class="foot-grid">
 <div>
 <a class="foot-brand" href="./">
-<img alt="" height="262" src="slike/logo-mark.png" width="522">
+<span class="adl-engine-logo" aria-hidden="true" style="--adl-logo-mask:url('slike/logo-mark.png')"><img alt="" height="262" src="slike/logo-mark.png" width="522"></span>
 <b>Auto dijagnostika Lazarević</b>
 </a>
 <p class="foot-about">Profesionalna auto dijagnostika i kodiranje za sve marke vozila. Vaš partner za elektroniku automobila.</p>
@@ -701,7 +705,7 @@
 </div>
 <script defer="" src="js/menu.js"></script>
 <script defer="" src="js/working-hours.js"></script>
-<script defer="" src="js/splash.js"></script>
+<script defer="" src="js/splash.js?v=4"></script>
 <script defer="" src="js/working-items.js"></script>
 <script defer="" src="js/language-switch.js?v=17"></script>
 <script defer="" src="js/chatbot.js?v=10"></script>
