@@ -578,3 +578,32 @@ html,body{background:#111214!important}body{font-size:15px;line-height:1.65;over
 
 /* Splash: only the dedicated red progress bar. */
 #splash-screen::after { content:none; display:none; }
+
+/* Keep all mobile CTA bands clear of the decorative red panel. */
+@media (max-width: 760px) {
+  .section:has(> .cta-band)::after {
+    content: none;
+  }
+  .section > .cta-band {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  .section > .cta-band .btn {
+    align-self: flex-start;
+    max-width: 100%;
+  }
+}
+
+/* Shared technical grid: identical to the homepage CTA on every CTA band. */
+.section:has(> .cta-band)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .035) 1px, transparent 1px);
+  background-size: 36px 36px;
+  pointer-events: none;
+}
