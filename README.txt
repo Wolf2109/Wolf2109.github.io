@@ -11,13 +11,8 @@ STRUKTURA
   js/                    menu, gallery, working-hours, working-items, kontaktForma, language-switch
   slike/                 originalne fotografije + slike/mini/ (male verzije za brzo učitavanje)
 
-KAKO DODATI NOVU SLIKU U GALERIJU
-  1. Ubacite sliku u slike/ (npr. slika56.webp). Preporuka: napravite i malu verziju (širina ~560 px) u slike/mini/slika56.webp.
-  2. U galerija.html na KRAJ liste (poslednji <figure>) kopirajte postojeći blok i izmenite ga:
-     <figure class="shot" data-category="ecu"> ... </figure>
-     data-category je "ecu" ili "dijagnostika". Najnovija slika se prikazuje prva.
-  3. Traka "Poslednji radovi" na početnoj strani sama čita poslednjih 10 stavki iz galerija.html.
-  (Ako mini verzija ne postoji, sajt automatski koristi veliku sliku.)
+KAKO DODATI FOTOGRAFIJE U GALERIJU
+  Pogledajte README-GALERIJA.txt za primere albuma sa više fotografija.
 
 CENE
   Cene su na dva mesta: cenovnik.html i spisak "Šta radimo" u index.html.
@@ -45,4 +40,4 @@ NAPOMENA
 
   404.html ima ugrađen CSS i logo; postavite ga u koren izvora GitHub Pages.
 
-GALERIJA PORTFOLIO: Redosled (najnoviji prvo) i pregled sa minijaturama automatski se izvode iz figure.shot u galerija.html. Novi rad dodati na kraj HTML galerije kao i ranije. Originalne fotografije koriste JPG, a minijature isključivo WebP. PNG logotipi i ikone ostaju nepromenjeni. Ne grupisati vozila bez potvrde da se radi o istom vozilu.
+GALERIJA PORTFOLIO: Jedan figure.shot predstavlja jedan album rada. Dodatne fotografije se navode u template.album-photos.
