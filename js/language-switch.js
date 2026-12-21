@@ -599,7 +599,19 @@
             "od 7.000 RSD": "from 7,000 RSD",
             "od 18.000 RSD": "from 18,000 RSD",
             "od 12.000 RSD": "from 12,000 RSD",
-            "DPF / EGR / AdBlue OFF od 8.000 RSD": "DPF / EGR / AdBlue OFF from 8,000 RSD"
+            "DPF / EGR / AdBlue OFF od 8.000 RSD": "DPF / EGR / AdBlue OFF from 8,000 RSD",
+            "HEX Editor": "HEX Editor",
+            "Fiat Doblo 1.6 mJet": "Fiat Doblo 1.6 mJet",
+            "Audi A6 C6 2.7 TDI": "Audi A6 C6 2.7 TDI",
+            "Pregled, izmena i poređenje binarnih fajlova do 32 MB. Obrada se odvija lokalno u vašem pregledaču.": "View, edit, and compare binary files up to 32 MB. Processing takes place locally in your browser.",
+            "DTC / OBD-II": "DTC / OBD-II",
+            "[ ADL / 02 ]": "[ ADL / 02 ]",
+            "OBD-II DATABASE": "OBD-II DATABASE",
+            "P": "P",
+            "B": "B",
+            "C": "C",
+            "U": "U",
+            "Auto Dijagnostika": "Auto Dijagnostika"
         },
         "attrs": {
             "placeholder": {
