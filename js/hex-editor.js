@@ -81,6 +81,11 @@
         <button type="button" class="secondary" data-a="save" hidden>Sačuvaj u nalog</button>
         <button type="button" class="secondary hx-fullscreen-btn" data-a="fullscreen" aria-pressed="false" title="Prikaži editor preko celog ekrana">⛶ Ceo ekran</button>
         <button type="button" class="danger" data-a="close">${embedded ? 'Zatvori fajl' : 'Zatvori'}</button></div>
+      <div class="hx-tools">
+        <label>Adresa <input data-i="goto" inputmode="text" autocomplete="off" spellcheck="false" placeholder="1A2B"></label><button type="button" class="secondary" data-a="goto">Idi</button>
+        <label>Traži <input data-i="find" autocomplete="off" spellcheck="false" placeholder="DE AD BE EF"></label>
+        <select data-i="mode" aria-label="Tip pretrage"><option value="hex">Hex</option><option value="dec">Dec</option><option value="text">Tekst</option><option value="wild">HEX ??</option></select>
+        <button type="button" class="secondary" data-a="prev" aria-label="Prethodni">‹</button><button type="button" class="secondary" data-a="next" aria-label="Sledeći">›</button></div>
       <div class="hx-tabs" data-o="tabs"></div><div class="hx-opts">
         ${seg('Vrednosti', 'fmt', [['hex', 'HEX'], ['dec', 'DEC']])}
         ${seg('Širina', 'unit', [['1', '8 bit'], ['2', '16 bit'], ['4', '32 bit'], ['signed','Int32'], ['float','Float32']])}
@@ -91,11 +96,6 @@
           <button type="button" class="secondary" data-p="cols" data-v="0" aria-pressed="false">Auto</button></div>
         <div class="hx-seg" role="group" aria-label="ASCII"><button type="button" class="secondary" data-p="ascii" data-v="toggle" aria-pressed="true">ASCII</button></div>
       </div>
-      <div class="hx-tools">
-        <label>Adresa <input data-i="goto" inputmode="text" autocomplete="off" spellcheck="false" placeholder="1A2B"></label><button type="button" class="secondary" data-a="goto">Idi</button>
-        <label>Traži <input data-i="find" autocomplete="off" spellcheck="false" placeholder="DE AD BE EF"></label>
-        <select data-i="mode" aria-label="Tip pretrage"><option value="hex">Hex</option><option value="dec">Dec</option><option value="text">Tekst</option><option value="wild">HEX ??</option></select>
-        <button type="button" class="secondary" data-a="prev" aria-label="Prethodni">‹</button><button type="button" class="secondary" data-a="next" aria-label="Sledeći">›</button></div>
       <div class="hx-modes" role="group" aria-label="Prikaz fajla"><button type="button" class="secondary" data-graph="hex" aria-pressed="true">HEX</button><button type="button" class="secondary" data-graph="2d" aria-pressed="false">2D</button><button type="button" class="secondary" data-graph="3d" aria-pressed="false">3D</button><button type="button" class="secondary" data-compare-open aria-pressed="false">Komparator</button></div>
       <div class="hx-wrap"><div class="hx-view"><div class="hx-space"><div class="hx-rows"></div></div></div>
         <div class="hx-graph" hidden><div class="hx-graph-tools"><button type="button" class="secondary" data-g="out">−</button><button type="button" class="secondary" data-g="in">+</button><button type="button" class="secondary" data-g="prev">‹</button><button type="button" class="secondary" data-g="next">›</button><label class="hx-dim">X <input type="number" min="2" max="64" value="16" data-dim="x"></label><label class="hx-dim">Y <input type="number" min="2" max="64" value="16" data-dim="y"></label><label><input type="checkbox" data-original> Original</label></div><canvas aria-label="Grafički prikaz vrednosti"></canvas><small class="hx-graph-label"></small></div>
